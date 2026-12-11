@@ -1,0 +1,346 @@
+{
+  "formatVersion": 3,
+  "gemStore": {
+    "mode": "offline_demo",
+    "currency": "VND",
+    "packages": [
+      {"id": "gem_100", "gems": 100, "priceVnd": 10000},
+      {"id": "gem_550", "gems": 550, "priceVnd": 50000},
+      {"id": "gem_1200", "gems": 1200, "priceVnd": 100000}
+    ]
+  },
+  "world": {
+    "normalEnemiesPerCombatMap": 30,
+    "enemyPackSizeMin": 5,
+    "enemyPackSizeMax": 8,
+    "eliteUnlockEnemies": 15,
+    "bossHealthBars": 3,
+    "legendaryDropChancePercent": {
+      "chest": 1,
+      "elite": 5,
+      "boss": 100
+    },
+    "safeZone": {
+      "id": "town",
+      "name": "Town"
+    },
+    "combatMaps": [
+      {
+        "id": "ruins",
+        "name": "Ruins",
+        "description": "Ancient halls overrun by slimes.",
+        "boss": "Ruin Warden",
+        "enemyPool": ["Blue Slime", "Red Slime"],
+        "level": 1,
+        "hp": 56,
+        "attack": 10,
+        "defense": 2,
+        "experience": 16,
+        "gold": 8,
+        "speed": 62
+      },
+      {
+        "id": "fortress",
+        "name": "Fortress",
+        "description": "Hold the bridge against the guard and wolves.",
+        "boss": "Iron Regent",
+        "enemyPool": ["Knight", "Wolf"],
+        "level": 4,
+        "hp": 98,
+        "attack": 16,
+        "defense": 5,
+        "experience": 25,
+        "gold": 13,
+        "speed": 72
+      },
+      {
+        "id": "kingdom",
+        "name": "Kingdom",
+        "description": "The dark court awaits its challenger.",
+        "boss": "Dark Sovereign",
+        "enemyPool": ["Knight", "Dark Knight"],
+        "level": 8,
+        "hp": 148,
+        "attack": 23,
+        "defense": 8,
+        "experience": 36,
+        "gold": 20,
+        "speed": 79
+      }
+    ],
+    "tower": {
+      "floorCount": 25,
+      "healthMultiplierPerFloor": 1.2,
+      "attackMultiplierPerFloor": 1.13,
+      "defenseMultiplierPerFloor": 1.1,
+      "bosses": [
+        "Ashen Vanguard",
+        "Galeheart Huntress",
+        "Obsidian Behemoth",
+        "Frostfang Tyrant",
+        "The Gilded Wyrm",
+        "Stormcaller Veyra",
+        "Dreadroot Colossus",
+        "The Hollow Knight",
+        "Crimson Archon",
+        "Abyssal Leviathan",
+        "The Star Eater",
+        "Emberwing Matriarch",
+        "Gravetide Reaper",
+        "The Crownless King",
+        "Eclipse, Last Ascendant",
+        "The Bone Sovereign",
+        "Molten Twinmaw",
+        "The Verdant Devourer",
+        "Clockwork Behemoth",
+        "The Pale Tempest",
+        "Nightmare Harbinger",
+        "The Shattered Oracle",
+        "Aurelion, Sunforged",
+        "The Void Emperor",
+        "Eclipse Prime"
+      ],
+      "rewardFloors": [5, 10, 15, 20, 25]
+    }
+  },
+  "classes": {
+    "knight": {
+      "name": "Knight",
+      "description": "Balanced fighter. Whirlwind damages, slows, and weakens nearby foes.",
+      "health": 110,
+      "stamina": 100,
+      "attack": 22,
+      "defense": 13,
+      "range": 62,
+      "moveSpeed": 170,
+      "criticalChancePercent": 5,
+      "attackCooldown": 0.36,
+      "skill": "Whirlwind",
+      "skills": [
+        {"id": "whirlwind", "name": "Whirlwind", "description": "Deal 2.2x damage in a wide area; slow and weaken foes.", "pointCost": 0, "cooldownSeconds": 7, "staminaCost": 30, "multiplier": 2.2, "range": 150},
+        {"id": "shield_bash", "name": "Shield Bash", "description": "Smash foes in front, dealing 1.8x damage and slowing them.", "pointCost": 1, "cooldownSeconds": 8, "staminaCost": 24, "multiplier": 1.8, "range": 135},
+        {"id": "battle_cry", "name": "Battle Cry", "description": "Increase attack and movement speed for 8 seconds.", "pointCost": 1, "cooldownSeconds": 18, "staminaCost": 20, "durationSeconds": 8, "attackBonus": 0.30, "speedBonus": 0.20},
+        {"id": "flame_arc", "name": "Flame Arc", "description": "Deal 1.7x area damage and burn nearby foes.", "pointCost": 1, "cooldownSeconds": 12, "staminaCost": 28, "multiplier": 1.7, "range": 145, "burnDamage": 4}
+      ],
+      "specialSkill": {
+        "name": "Solar Judgment",
+        "description": "Unleash a blazing area strike and burn nearby foes.",
+        "cooldownSeconds": 60,
+        "staminaCost": 50,
+        "range": 260,
+        "multiplier": 5.0,
+        "effect": "burn",
+        "effectDurationSeconds": 6,
+        "effectValue": 18
+      },
+      "passive": {
+        "name": "Double Strike",
+        "description": "30% chance to deal double damage on one hit.",
+        "chancePercent": 30,
+        "damageMultiplier": 2
+      }
+    },
+    "lancer": {
+      "name": "Lancer",
+      "description": "Light duelist. Piercing Thrust burns and breaks the defense of foes in front.",
+      "health": 82,
+      "stamina": 115,
+      "attack": 18,
+      "defense": 8,
+      "range": 108,
+      "moveSpeed": 187,
+      "criticalChancePercent": 10,
+      "attackCooldown": 0.3,
+      "skill": "Piercing Thrust",
+      "skills": [
+        {"id": "piercing_thrust", "name": "Piercing Thrust", "description": "Pierce foes in front for 2.6x damage, burn, and break defense.", "pointCost": 0, "cooldownSeconds": 7, "staminaCost": 30, "multiplier": 2.6, "range": 230, "burnDamage": 5},
+        {"id": "pinning_shot", "name": "Pinning Shot", "description": "Strike a distant target for 1.7x damage and heavily slow it.", "pointCost": 1, "cooldownSeconds": 9, "staminaCost": 22, "multiplier": 1.7, "range": 300},
+        {"id": "wind_step", "name": "Wind Step", "description": "Gain attack speed and movement speed for 6 seconds.", "pointCost": 1, "cooldownSeconds": 16, "staminaCost": 20, "durationSeconds": 6, "attackBonus": 0.25, "speedBonus": 0.35},
+        {"id": "venom_lance", "name": "Venom Lance", "description": "Pierce a foe for 1.9x damage, poison it, and weaken it.", "pointCost": 1, "cooldownSeconds": 11, "staminaCost": 25, "multiplier": 1.9, "range": 205, "poisonDamage": 4}
+      ],
+      "specialSkill": {
+        "name": "Meteor Spear",
+        "description": "Pierce a long line of enemies with a defense-breaking lance.",
+        "cooldownSeconds": 60,
+        "staminaCost": 50,
+        "range": 470,
+        "multiplier": 6.0,
+        "directional": true,
+        "effect": "defense_break",
+        "effectDurationSeconds": 8,
+        "effectValue": 0.65
+      },
+      "passive": {
+        "name": "Quick Tempo",
+        "description": "30% chance to attack twice as fast for 1 second.",
+        "chancePercent": 30,
+        "attackSpeedMultiplier": 2,
+        "durationSeconds": 1
+      }
+    },
+    "tanker": {
+      "name": "Tanker",
+      "description": "Heavy guardian. Iron Guard strengthens defense, reflects a hit, and slows nearby foes.",
+      "health": 155,
+      "stamina": 110,
+      "attack": 16,
+      "defense": 22,
+      "range": 34,
+      "moveSpeed": 152,
+      "criticalChancePercent": 3,
+      "attackCooldown": 0.48,
+      "skill": "Iron Guard",
+      "skills": [
+        {"id": "iron_guard", "name": "Iron Guard", "description": "Raise defense, ready a reflected counter, and slow nearby foes.", "pointCost": 0, "cooldownSeconds": 7, "staminaCost": 30, "durationSeconds": 5, "defenseBonus": 0.65, "reflectMultiplier": 1.25},
+        {"id": "ground_slam", "name": "Ground Slam", "description": "Smash nearby foes for 2x damage and knock their tempo down.", "pointCost": 1, "cooldownSeconds": 10, "staminaCost": 28, "multiplier": 2, "range": 155},
+        {"id": "fortress", "name": "Fortress", "description": "Greatly increase defense for 10 seconds.", "pointCost": 1, "cooldownSeconds": 18, "staminaCost": 22, "durationSeconds": 10, "defenseBonus": 0.85},
+        {"id": "challengers_roar", "name": "Challenger's Roar", "description": "Weaken and slow every nearby enemy for 5 seconds.", "pointCost": 1, "cooldownSeconds": 14, "staminaCost": 24, "durationSeconds": 5, "range": 190}
+      ],
+      "specialSkill": {
+        "name": "Titan's Bastion",
+        "description": "Crush nearby foes and gain powerful defense and thorns.",
+        "cooldownSeconds": 60,
+        "staminaCost": 50,
+        "range": 230,
+        "multiplier": 4.0,
+        "effect": "slow",
+        "effectDurationSeconds": 5,
+        "effectValue": 0.55,
+        "defenseBonus": 1.0,
+        "reflectMultiplier": 2.0
+      },
+      "passive": {
+        "name": "Thorn Guard",
+        "description": "30% chance to reflect 200% damage when hit.",
+        "chancePercent": 30,
+        "reflectDamageMultiplier": 2
+      }
+    }
+  },
+  "combat": {
+    "heavyAttackMultiplier": 1.75,
+    "heavyAttackStaminaCost": 24,
+    "dodgeStaminaCost": 28,
+    "sprintStaminaDrainPerSecond": 22,
+    "staminaRegenerationPerSecond": 19,
+    "criticalDamageMultiplier": 1.75,
+    "playerInvulnerabilitySeconds": 0.45,
+    "deathGoldLossPercent": 10,
+    "normalEnemiesPerMap": 30,
+    "enemyAttackRanges": {
+      "Blue Slime": 52,
+      "Red Slime": 66,
+      "Knight": 72,
+      "Wolf": 94,
+      "Dark Knight": 78
+    },
+    "enemyDetectionRanges": {
+      "Blue Slime": 410,
+      "Red Slime": 450,
+      "Knight": 430,
+      "Wolf": 560,
+      "Dark Knight": 470
+    },
+    "enemyLeashDistance": 700,
+    "enemyScoutLeashDistance": 430,
+    "packFlankDistance": 94,
+    "packAttackDelaySeconds": 0.62,
+    "packVolleyCooldownSeconds": 1.4,
+    "packFlankDamageMultiplier": 1.25,
+    "eliteHealthMultiplier": 4,
+    "eliteAttackMultiplier": 1.55,
+    "bossHealthPerBar": 380,
+    "bossAttackRanges": [155, 360, 650],
+    "bossAttackMultiplier": 1.8,
+    "bossSpeedMultiplier": 1.28,
+    "bossTeleportIntervalSeconds": 10,
+    "bossTeleportPhaseReductionSeconds": 1.3,
+    "bossTeleportMinDistance": 245,
+    "bossSummonIntervalSeconds": 13,
+    "bossSummonPhaseReductionSeconds": 1.5,
+    "bossSummonMaxMinions": 4,
+    "bossSummonCount": 2,
+    "bossWardPillarHealth": 78,
+    "bossWardPillarHealthPerPhase": 18,
+    "enemyPowerMultiplier": 3,
+    "skillCooldownSeconds": 7,
+    "skillStaminaCost": 30,
+    "skillPointsPerLevel": 1,
+    "skillMaxLevel": 5,
+    "skillPowerPerLevel": 0.12,
+    "classChangeTicketGold": 250000,
+    "weaponPassiveName": "Ember Echo",
+    "weaponPassiveChancePercent": 20,
+    "weaponPassiveDamageMultiplier": 1.5,
+    "dashDurationSeconds": 0.17,
+    "dashSpeed": 520
+  },
+  "climate": {
+    "seasons": [
+      {"id": "spring", "name": "Spring", "playerSpeedMultiplier": 1.02, "playerStaminaMultiplier": 1.08, "playerAttackMultiplier": 1.0, "enemySpeedMultiplier": 0.98, "enemyAttackMultiplier": 0.97},
+      {"id": "summer", "name": "Summer", "playerSpeedMultiplier": 0.98, "playerStaminaMultiplier": 0.88, "playerAttackMultiplier": 1.03, "enemySpeedMultiplier": 1.04, "enemyAttackMultiplier": 1.04},
+      {"id": "autumn", "name": "Autumn", "playerSpeedMultiplier": 0.98, "playerStaminaMultiplier": 1.0, "playerAttackMultiplier": 1.0, "enemySpeedMultiplier": 1.02, "enemyAttackMultiplier": 1.02},
+      {"id": "winter", "name": "Winter", "playerSpeedMultiplier": 0.94, "playerStaminaMultiplier": 0.92, "playerAttackMultiplier": 0.97, "enemySpeedMultiplier": 0.92, "enemyAttackMultiplier": 0.94}
+    ],
+    "weather": [
+      {"id": "clear", "name": "Clear", "playerSpeedMultiplier": 1.0, "playerStaminaMultiplier": 1.0, "playerAttackMultiplier": 1.0, "enemySpeedMultiplier": 1.0, "enemyAttackMultiplier": 1.0, "enemyDetectionMultiplier": 1.0},
+      {"id": "rain", "name": "Rain", "playerSpeedMultiplier": 0.93, "playerStaminaMultiplier": 0.92, "playerAttackMultiplier": 1.0, "enemySpeedMultiplier": 0.92, "enemyAttackMultiplier": 0.97, "enemyDetectionMultiplier": 0.82},
+      {"id": "snow", "name": "Snow", "playerSpeedMultiplier": 0.88, "playerStaminaMultiplier": 0.84, "playerAttackMultiplier": 0.96, "enemySpeedMultiplier": 0.82, "enemyAttackMultiplier": 0.91, "enemyDetectionMultiplier": 0.72}
+    ]
+  },
+  "progression": {
+    "maxLevel": 50,
+    "weaponMaxLevel": 25,
+    "baseExperienceToNextLevel": 90,
+    "experienceIncreasePerLevel": 38,
+    "healthPerLevel": 12,
+    "attackPerLevel": 3,
+    "inventoryLimit": 24,
+    "equipmentSlots": ["Weapon", "Helmet", "Armor", "Gloves", "Boots", "Ring"]
+  },
+  "loot": {
+    "rarities": ["Rare", "Epic", "Legend"],
+    "itemStats": ["attack", "defense", "health", "stamina", "criticalChancePercent", "fireDamage", "attackSpeed", "moveSpeed"],
+    "chestLegendaryChancePercent": 1,
+    "eliteLegendaryChancePercent": 5,
+    "bossLegendaryChancePercent": 100,
+    "potionPrices": {
+      "Health Potion": 25,
+      "Stamina Potion": 18,
+      "Attack Potion": 38,
+      "Defense Potion": 38,
+      "Speed Potion": 32,
+      "Fire Damage Potion": 42,
+      "Burn Potion": 50,
+      "Poison Potion": 50,
+      "Slow Potion": 42,
+      "Weakness Potion": 42,
+      "Defense Break Potion": 48
+    },
+    "equipmentBasePrice": 120,
+    "reforgeBasePrice": 75,
+    "upgradeBasePrice": 90,
+    "materialPrice": 35
+  },
+  "statusEffects": [
+    {"id": "attack_up", "name": "ATK UP", "durationSeconds": 20, "value": 0.25, "stacks": false, "icon": "ATK"},
+    {"id": "defense_up", "name": "DEF UP", "durationSeconds": 20, "value": 0.30, "stacks": false, "icon": "DEF"},
+    {"id": "speed_up", "name": "SPEED UP", "durationSeconds": 15, "value": 0.25, "stacks": false, "icon": "SPD"},
+    {"id": "fire_damage_up", "name": "FIRE UP", "durationSeconds": 18, "value": 0.30, "stacks": false, "icon": "FIR"},
+    {"id": "burn", "name": "BURN", "durationSeconds": 6, "value": 4, "tickSeconds": 1, "stacks": true, "icon": "BRN"},
+    {"id": "poison", "name": "POISON", "durationSeconds": 8, "value": 3, "tickSeconds": 1, "stacks": true, "icon": "PSN"},
+    {"id": "slow", "name": "SLOW", "durationSeconds": 5, "value": 0.35, "stacks": false, "icon": "SLW"},
+    {"id": "weakness", "name": "WEAKNESS", "durationSeconds": 6, "value": 0.25, "stacks": false, "icon": "WEK"},
+    {"id": "defense_break", "name": "DEF BREAK", "durationSeconds": 6, "value": 0.35, "stacks": false, "icon": "BRK"},
+    {"id": "attack_slow", "name": "SAPPED", "durationSeconds": 4, "value": 0.25, "stacks": false, "icon": "SAP"},
+    {"id": "vulnerability", "name": "EXPOSED", "durationSeconds": 4, "value": 0.20, "stacks": false, "icon": "EXP"}
+  ],
+  "townNpcs": [
+    {"id": "blacksmith", "name": "Blacksmith", "service": "Upgrade"},
+    {"id": "merchant", "name": "Merchant", "service": "Shop"},
+    {"id": "reforge", "name": "Reforge Keeper", "service": "Reforge"},
+    {"id": "potion", "name": "Potion Brewer", "service": "Potions"},
+    {"id": "equipment", "name": "Equipment Guide", "service": "Equipment"},
+    {"id": "guide", "name": "Town Guide", "service": "Guide"}
+  ]
+}
