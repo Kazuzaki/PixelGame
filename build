@@ -1,0 +1,2403 @@
+# ninja log v6
+64	476	8131773936114602	_deps/raylib-build/raylib/CMakeFiles/raylib.dir/utils.c.obj	e4ec0b94ebcdfd1f
+107	2990	8131773936544483	_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/platform.c.obj	b1eecdbd6a10cc15
+56	6293	8131773936035660	_deps/raylib-build/raylib/CMakeFiles/raylib.dir/rtextures.c.obj	104e93bbb10c2c1b
+160	3347	8131773937084388	_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/null_init.c.obj	f9d1ed0ff3d50d2f
+72	3318	8131773936196496	_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/context.c.obj	5a47aef294cd0019
+45	1130	8131773935919945	_deps/raylib-build/raylib/CMakeFiles/raylib.dir/rshapes.c.obj	716b95fe19c34435
+138	3376	8131773936853396	_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/egl_context.c.obj	22ec62b4c4cd9504
+50	1824	8131773935969975	_deps/raylib-build/raylib/CMakeFiles/raylib.dir/rtext.c.obj	47e33da0b1c9e191
+26	7402	8134099489656917	CMakeFiles/PixelGame.dir/src/core/Game.cpp.obj	6b96d14fb773461b
+80	3334	8131773936266850	_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/init.c.obj	6e74db88954f7735
+117	3375	8131773936638389	_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/vulkan.c.obj	630029ae930bc7a9
+149	3002	8131773936959002	_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/osmesa_context.c.obj	e1d29aedbcd92944
+28	8085	8131773935760683	_deps/raylib-build/raylib/CMakeFiles/raylib.dir/raudio.c.obj	51cdbad3410cf3c
+200	3379	8131773937472537	_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/null_joystick.c.obj	59fac798bb536fd4
+170	2969	8131773937177480	_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/null_monitor.c.obj	76bf595ca2e6a65
+95	3358	8131773936427658	_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/monitor.c.obj	5ca0b096c6cfa8da
+88	3404	8131773936350951	_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/input.c.obj	ae0a8dc0ccf3b047
+184	3373	8131773937317378	_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/null_window.c.obj	959e7cea46e5f897
+125	3376	8131773936731542	_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/window.c.obj	52abd78fb4611b40
+214	3374	8131773937615807	_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_module.c.obj	eaf63035f042d1ac
+477	3406	8131773940232634	_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_thread.c.obj	650971d08a07fabb
+3002	4626	8131773965499403	_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/wgl_context.c.obj	c9f9f89b30bbe4bc
+7402	7813	8134099563406013	PixelGame.exe	c638cc91a796c49a
+227	3012	8131773937749634	_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_time.c.obj	773af188e4b79757
+20	5476	8134099160492555	CMakeFiles/PixelGame.dir/src/main.cpp.obj	816dec442d15f652
+1130	3606	8131773946775447	_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_init.c.obj	a3d73e6a03fbac93
+1824	3992	8131773953712922	_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_joystick.c.obj	9ecf2bc6eb9bda47
+38	4716	8131773935858930	_deps/raylib-build/raylib/CMakeFiles/raylib.dir/rmodels.c.obj	5cf1986e72aa550b
+2969	4537	8131773965163334	_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_monitor.c.obj	53263768ae8199b4
+34	4825	8131773935812545	_deps/raylib-build/raylib/CMakeFiles/raylib.dir/rcore.c.obj	313fd1c7bee9ffe2
+27	656	8131774530589517	CMakeFiles/PixelGame.dir/src/core/Text.cpp.obj	7d5aa44bc37110f6
+2991	4888	8131773965374179	_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_window.c.obj	fd71baabeed55563
+39	2371	8131774530695167	_deps/raylib-build/raylib/libraylib.a	4f350742626002b4
+56	547	8131779443216967	CMakeFiles/PixelGame.dir/src/world/Map.cpp.obj	2dd1032f70cd1df1
+52	635	8131779443176969	CMakeFiles/PixelGame.dir/src/entities/Player.cpp.obj	72506fb88192d2c
+27	11167	8144269372759640	build.ninja	43bd4caea8b4e9a5
+27	11167	8144269372759640	D:/PixelGame/build/cmake_install.cmake	43bd4caea8b4e9a5
+27	11167	8144269372759640	D:/PixelGame/build/_deps/nlohmann_json-build/cmake_install.cmake	43bd4caea8b4e9a5
+27	11167	8144269372759640	D:/PixelGame/build/_deps/raylib-build/cmake_install.cmake	43bd4caea8b4e9a5
+27	11167	8144269372759640	D:/PixelGame/build/_deps/raylib-build/raylib/cmake_install.cmake	43bd4caea8b4e9a5
+27	11167	8144269372759640	D:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/cmake_install.cmake	43bd4caea8b4e9a5
+27	11167	8144269372759640	D:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src/cmake_install.cmake	43bd4caea8b4e9a5
+27	11167	8144269372759640	D:/PixelGame/build/_deps/raylib-build/CTestTestfile.cmake	43bd4caea8b4e9a5
+27	11167	8144269372759640	D:/PixelGame/build/_deps/raylib-build/raylib/CTestTestfile.cmake	43bd4caea8b4e9a5
+23	3072	8144269373349956	CMakeFiles/PixelGame.dir/src/world/Map.cpp.obj	2dd1032f70cd1df1
+6	3080	8144269373184822	CMakeFiles/PixelGame.dir/src/main.cpp.obj	816dec442d15f652
+19	3130	8144269373309946	CMakeFiles/PixelGame.dir/src/entities/Player.cpp.obj	72506fb88192d2c
+10	4185	8144269373224798	CMakeFiles/PixelGame.dir/src/core/BackendClient.cpp.obj	c90ed4095b5595db
+28	7531	8144269373401127	_deps/raylib-build/raylib/libraylib.a	a8cd1f2ec6906d80
+15	8743	8144269373269953	CMakeFiles/PixelGame.dir/src/core/Game.cpp.obj	6b96d14fb773461b
+8743	12119	8144269460555517	PixelGame.exe	e4a3395e4ae7211c
+12	419	8144270045805330	CMakeFiles/PixelGame.dir/src/world/Map.cpp.obj	2dd1032f70cd1df1
+6	9577	8144270045745512	CMakeFiles/PixelGame.dir/src/core/Game.cpp.obj	6b96d14fb773461b
+9577	9995	8144270141461825	PixelGame.exe	e4a3395e4ae7211c
+5	7607	8144271078755678	CMakeFiles/PixelGame.dir/src/core/Game.cpp.obj	6b96d14fb773461b
+7608	8035	8144271154790459	PixelGame.exe	e4a3395e4ae7211c
+2159	4138	8164994974830304	CMakeFiles/PixelGame.dir/src/world/Map.cpp.obj	2dd1032f70cd1df1
+19	4138	8164994953431712	CMakeFiles/PixelGame.dir/src/main.cpp.obj	816dec442d15f652
+2152	4185	8164994974760304	CMakeFiles/PixelGame.dir/src/entities/Player.cpp.obj	72506fb88192d2c
+2149	9411	8164994974730335	CMakeFiles/PixelGame.dir/src/core/Game.cpp.obj	6b96d14fb773461b
+9411	14842	8164995047349594	PixelGame.exe	e4a3395e4ae7211c
+5	6993	8164995697022456	CMakeFiles/PixelGame.dir/src/core/Game.cpp.obj	6b96d14fb773461b
+6994	7434	8164995766911118	PixelGame.exe	e4a3395e4ae7211c
+6	6965	8164996342208014	CMakeFiles/PixelGame.dir/src/core/Game.cpp.obj	6b96d14fb773461b
+6965	7406	8164996411787254	PixelGame.exe	e4a3395e4ae7211c
+63	8858	8165005737812138	CMakeFiles/PixelGame.dir/src/main.cpp.obj	816dec442d15f652
+6	7192	8165006265537043	CMakeFiles/PixelGame.dir/src/core/Game.cpp.obj	6b96d14fb773461b
+7192	10124	8165006337409385	PixelGame.exe	e4a3395e4ae7211c
+222	1698	8183129174550479	CMakeFiles/PixelGame.dir/src/entities/Player.cpp.obj	72506fb88192d2c
+41	1702	8183129172737006	CMakeFiles/PixelGame.dir/src/main.cpp.obj	816dec442d15f652
+213	4260	8183129174460454	CMakeFiles/PixelGame.dir/src/core/BackendClient.cpp.obj	c90ed4095b5595db
+218	9128	8183129174510486	CMakeFiles/PixelGame.dir/src/core/Game.cpp.obj	6b96d14fb773461b
+9129	10211	8183129263617292	PixelGame.exe	e4a3395e4ae7211c
+52	724	8183132045555914	CMakeFiles/PixelGame.dir/src/entities/Player.cpp.obj	72506fb88192d2c
+43	4125	8183132045455921	CMakeFiles/PixelGame.dir/src/core/BackendClient.cpp.obj	c90ed4095b5595db
+48	9378	8183132045515933	CMakeFiles/PixelGame.dir/src/core/Game.cpp.obj	6b96d14fb773461b
+9378	9901	8183132138817086	PixelGame.exe	e4a3395e4ae7211c
+66	628	8183145760431996	CMakeFiles/PixelGame.dir/src/world/Map.cpp.obj	2dd1032f70cd1df1
+60	751	8183145760360462	CMakeFiles/PixelGame.dir/src/entities/Player.cpp.obj	72506fb88192d2c
+43	1436	8183145760200401	CMakeFiles/PixelGame.dir/src/main.cpp.obj	816dec442d15f652
+51	8681	8183145760270469	CMakeFiles/PixelGame.dir/src/core/Game.cpp.obj	6b96d14fb773461b
+8681	9154	8183145846571551	PixelGame.exe	e4a3395e4ae7211c
+47	8258	8183146473341888	CMakeFiles/PixelGame.dir/src/core/Game.cpp.obj	6b96d14fb773461b
+8258	8750	8183146555445995	PixelGame.exe	e4a3395e4ae7211c
+42	527	8183149599694162	CMakeFiles/PixelGame.dir/src/world/Map.cpp.obj	2dd1032f70cd1df1
+528	1002	8183149604540669	PixelGame.exe	e4a3395e4ae7211c
+
+# CMAKE generated file: DO NOT EDIT!
+# Generated by "Ninja" Generator, CMake Version 4.4
+
+# This file contains all the build statements describing the
+# compilation DAG.
+
+# =============================================================================
+# Write statements declared in CMakeLists.txt:
+# 
+# Which is the root file.
+# =============================================================================
+
+# =============================================================================
+# Project: PixelGame
+# Configurations: Debug
+# =============================================================================
+
+#############################################
+# Minimal version of Ninja required by this file
+
+ninja_required_version = 1.5
+
+
+#############################################
+# Set configuration variable for custom commands.
+
+CONFIGURATION = Debug
+# =============================================================================
+# Include auxiliary files.
+
+
+#############################################
+# Include rules file.
+
+include CMakeFiles/rules.ninja
+
+# =============================================================================
+
+#############################################
+# Logical path to working directory; prefix for absolute paths.
+
+cmake_ninja_workdir = D$:/PixelGame/build/
+# =============================================================================
+# Object build statements for EXECUTABLE target PixelGame
+
+
+#############################################
+# Order-only phony target for PixelGame
+
+build cmake_object_order_depends_target_PixelGame: phony || cmake_object_order_depends_target_glfw cmake_object_order_depends_target_raylib
+
+build CMakeFiles/PixelGame.dir/src/main.cpp.obj: CXX_COMPILER__PixelGame_unscanned_Debug D$:/PixelGame/src/main.cpp || cmake_object_order_depends_target_PixelGame
+  CONFIG = Debug
+  DEFINES = -DGRAPHICS_API_OPENGL_33 -DPIXELGAME_ASSET_DIR=\"D:/PixelGame/assets\" -DPIXELGAME_DATA_DIR=\"D:/PixelGame/data\" -DPLATFORM_DESKTOP
+  DEP_FILE = CMakeFiles\PixelGame.dir\src\main.cpp.obj.d
+  FLAGS = -g -std=c++17 -Wall -Wextra -Wpedantic -Wconversion -Wshadow
+  INCLUDES = -ID:/PixelGame/src -ID:/PixelGame/build/_deps/raylib-src/src -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/nlohmann_json-src/include
+  OBJECT_DIR = CMakeFiles\PixelGame.dir
+  OBJECT_FILE_DIR = CMakeFiles\PixelGame.dir\src
+  TARGET_SUPPORT_DIR = CMakeFiles\PixelGame.dir
+
+build CMakeFiles/PixelGame.dir/src/core/BackendClient.cpp.obj: CXX_COMPILER__PixelGame_unscanned_Debug D$:/PixelGame/src/core/BackendClient.cpp || cmake_object_order_depends_target_PixelGame
+  CONFIG = Debug
+  DEFINES = -DGRAPHICS_API_OPENGL_33 -DPIXELGAME_ASSET_DIR=\"D:/PixelGame/assets\" -DPIXELGAME_DATA_DIR=\"D:/PixelGame/data\" -DPLATFORM_DESKTOP
+  DEP_FILE = CMakeFiles\PixelGame.dir\src\core\BackendClient.cpp.obj.d
+  FLAGS = -g -std=c++17 -Wall -Wextra -Wpedantic -Wconversion -Wshadow
+  INCLUDES = -ID:/PixelGame/src -ID:/PixelGame/build/_deps/raylib-src/src -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/nlohmann_json-src/include
+  OBJECT_DIR = CMakeFiles\PixelGame.dir
+  OBJECT_FILE_DIR = CMakeFiles\PixelGame.dir\src\core
+  TARGET_SUPPORT_DIR = CMakeFiles\PixelGame.dir
+
+build CMakeFiles/PixelGame.dir/src/core/Game.cpp.obj: CXX_COMPILER__PixelGame_unscanned_Debug D$:/PixelGame/src/core/Game.cpp || cmake_object_order_depends_target_PixelGame
+  CONFIG = Debug
+  DEFINES = -DGRAPHICS_API_OPENGL_33 -DPIXELGAME_ASSET_DIR=\"D:/PixelGame/assets\" -DPIXELGAME_DATA_DIR=\"D:/PixelGame/data\" -DPLATFORM_DESKTOP
+  DEP_FILE = CMakeFiles\PixelGame.dir\src\core\Game.cpp.obj.d
+  FLAGS = -g -std=c++17 -Wall -Wextra -Wpedantic -Wconversion -Wshadow
+  INCLUDES = -ID:/PixelGame/src -ID:/PixelGame/build/_deps/raylib-src/src -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/nlohmann_json-src/include
+  OBJECT_DIR = CMakeFiles\PixelGame.dir
+  OBJECT_FILE_DIR = CMakeFiles\PixelGame.dir\src\core
+  TARGET_SUPPORT_DIR = CMakeFiles\PixelGame.dir
+
+build CMakeFiles/PixelGame.dir/src/core/Text.cpp.obj: CXX_COMPILER__PixelGame_unscanned_Debug D$:/PixelGame/src/core/Text.cpp || cmake_object_order_depends_target_PixelGame
+  CONFIG = Debug
+  DEFINES = -DGRAPHICS_API_OPENGL_33 -DPIXELGAME_ASSET_DIR=\"D:/PixelGame/assets\" -DPIXELGAME_DATA_DIR=\"D:/PixelGame/data\" -DPLATFORM_DESKTOP
+  DEP_FILE = CMakeFiles\PixelGame.dir\src\core\Text.cpp.obj.d
+  FLAGS = -g -std=c++17 -Wall -Wextra -Wpedantic -Wconversion -Wshadow
+  INCLUDES = -ID:/PixelGame/src -ID:/PixelGame/build/_deps/raylib-src/src -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/nlohmann_json-src/include
+  OBJECT_DIR = CMakeFiles\PixelGame.dir
+  OBJECT_FILE_DIR = CMakeFiles\PixelGame.dir\src\core
+  TARGET_SUPPORT_DIR = CMakeFiles\PixelGame.dir
+
+build CMakeFiles/PixelGame.dir/src/entities/Player.cpp.obj: CXX_COMPILER__PixelGame_unscanned_Debug D$:/PixelGame/src/entities/Player.cpp || cmake_object_order_depends_target_PixelGame
+  CONFIG = Debug
+  DEFINES = -DGRAPHICS_API_OPENGL_33 -DPIXELGAME_ASSET_DIR=\"D:/PixelGame/assets\" -DPIXELGAME_DATA_DIR=\"D:/PixelGame/data\" -DPLATFORM_DESKTOP
+  DEP_FILE = CMakeFiles\PixelGame.dir\src\entities\Player.cpp.obj.d
+  FLAGS = -g -std=c++17 -Wall -Wextra -Wpedantic -Wconversion -Wshadow
+  INCLUDES = -ID:/PixelGame/src -ID:/PixelGame/build/_deps/raylib-src/src -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/nlohmann_json-src/include
+  OBJECT_DIR = CMakeFiles\PixelGame.dir
+  OBJECT_FILE_DIR = CMakeFiles\PixelGame.dir\src\entities
+  TARGET_SUPPORT_DIR = CMakeFiles\PixelGame.dir
+
+build CMakeFiles/PixelGame.dir/src/world/Map.cpp.obj: CXX_COMPILER__PixelGame_unscanned_Debug D$:/PixelGame/src/world/Map.cpp || cmake_object_order_depends_target_PixelGame
+  CONFIG = Debug
+  DEFINES = -DGRAPHICS_API_OPENGL_33 -DPIXELGAME_ASSET_DIR=\"D:/PixelGame/assets\" -DPIXELGAME_DATA_DIR=\"D:/PixelGame/data\" -DPLATFORM_DESKTOP
+  DEP_FILE = CMakeFiles\PixelGame.dir\src\world\Map.cpp.obj.d
+  FLAGS = -g -std=c++17 -Wall -Wextra -Wpedantic -Wconversion -Wshadow
+  INCLUDES = -ID:/PixelGame/src -ID:/PixelGame/build/_deps/raylib-src/src -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/nlohmann_json-src/include
+  OBJECT_DIR = CMakeFiles\PixelGame.dir
+  OBJECT_FILE_DIR = CMakeFiles\PixelGame.dir\src\world
+  TARGET_SUPPORT_DIR = CMakeFiles\PixelGame.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target PixelGame
+
+
+#############################################
+# Link the executable PixelGame.exe
+
+build PixelGame.exe: CXX_EXECUTABLE_LINKER__PixelGame_Debug CMakeFiles/PixelGame.dir/src/main.cpp.obj CMakeFiles/PixelGame.dir/src/core/BackendClient.cpp.obj CMakeFiles/PixelGame.dir/src/core/Game.cpp.obj CMakeFiles/PixelGame.dir/src/core/Text.cpp.obj CMakeFiles/PixelGame.dir/src/entities/Player.cpp.obj CMakeFiles/PixelGame.dir/src/world/Map.cpp.obj | _deps/raylib-build/raylib/libraylib.a || _deps/raylib-build/raylib/external/glfw/src/glfw _deps/raylib-build/raylib/libraylib.a
+  CONFIG = Debug
+  FLAGS = -g
+  LINK_LIBRARIES = _deps/raylib-build/raylib/libraylib.a  -lwinhttp  -lopengl32  -lglu32  -lwinmm  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = CMakeFiles\PixelGame.dir
+  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build && D:\CMake\bin\cmake.exe -E make_directory D:/PixelGame/build/data && D:\CMake\bin\cmake.exe -E copy_if_different D:/PixelGame/data/game_balance.json D:/PixelGame/build/data/game_balance.json && D:\CMake\bin\cmake.exe -E copy_directory D:/PixelGame/assets D:/PixelGame/build/assets"
+  PRE_LINK = cd .
+  TARGET_FILE = PixelGame.exe
+  TARGET_IMPLIB = libPixelGame.dll.a
+  TARGET_PDB = PixelGame.exe.dbg
+  TARGET_SUPPORT_DIR = CMakeFiles\PixelGame.dir
+
+
+#############################################
+# Utility command for package
+
+build CMakeFiles/package.util: CUSTOM_COMMAND all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build && D:\CMake\bin\cpack.exe --config ./CPackConfig.cmake"
+  DESC = Run CPack packaging tool...
+  pool = console
+  restat = 1
+
+build package: phony CMakeFiles/package.util
+
+
+#############################################
+# Utility command for package_source
+
+build CMakeFiles/package_source.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build && D:\CMake\bin\cpack.exe --config ./CPackSourceConfig.cmake"
+  DESC = Run CPack packaging tool for source...
+  pool = console
+  restat = 1
+
+build package_source: phony CMakeFiles/package_source.util
+
+
+#############################################
+# Utility command for edit_cache
+
+build CMakeFiles/edit_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build && D:\CMake\bin\cmake-gui.exe -SD:\PixelGame -BD:\PixelGame\build"
+  DESC = Running CMake cache editor...
+  pool = console
+  restat = 1
+
+build edit_cache: phony CMakeFiles/edit_cache.util
+
+
+#############################################
+# Utility command for rebuild_cache
+
+build CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build && D:\CMake\bin\cmake.exe --regenerate-during-build -SD:\PixelGame -BD:\PixelGame\build"
+  DESC = Running CMake to regenerate build system...
+  pool = console
+  restat = 1
+
+build rebuild_cache: phony CMakeFiles/rebuild_cache.util
+
+
+#############################################
+# Utility command for list_install_components
+
+build list_install_components: phony
+
+
+#############################################
+# Utility command for install
+
+build CMakeFiles/install.util: CUSTOM_COMMAND all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build && D:\CMake\bin\cmake.exe -P cmake_install.cmake"
+  DESC = Install the project...
+  pool = console
+  restat = 1
+
+build install: phony CMakeFiles/install.util
+
+
+#############################################
+# Utility command for install/local
+
+build CMakeFiles/install/local.util: CUSTOM_COMMAND all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build && D:\CMake\bin\cmake.exe -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake"
+  DESC = Installing only the local directory...
+  pool = console
+  restat = 1
+
+build install/local: phony CMakeFiles/install/local.util
+
+
+#############################################
+# Utility command for install/strip
+
+build CMakeFiles/install/strip.util: CUSTOM_COMMAND all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build && D:\CMake\bin\cmake.exe -DCMAKE_INSTALL_DO_STRIP=1 -P cmake_install.cmake"
+  DESC = Installing the project stripped...
+  pool = console
+  restat = 1
+
+build install/strip: phony CMakeFiles/install/strip.util
+
+# =============================================================================
+# Write statements declared in CMakeLists.txt:
+# D:/PixelGame/CMakeLists.txt
+# =============================================================================
+
+
+#############################################
+# Utility command for package
+
+build _deps/nlohmann_json-build/CMakeFiles/package.util: CUSTOM_COMMAND _deps/nlohmann_json-build/all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build && D:\CMake\bin\cpack.exe --config ./CPackConfig.cmake"
+  DESC = Run CPack packaging tool...
+  pool = console
+  restat = 1
+
+build _deps/nlohmann_json-build/package: phony _deps/nlohmann_json-build/CMakeFiles/package.util
+
+
+#############################################
+# Utility command for package_source
+
+build _deps/nlohmann_json-build/CMakeFiles/package_source.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build && D:\CMake\bin\cpack.exe --config ./CPackSourceConfig.cmake"
+  DESC = Run CPack packaging tool for source...
+  pool = console
+  restat = 1
+
+build _deps/nlohmann_json-build/package_source: phony _deps/nlohmann_json-build/CMakeFiles/package_source.util
+
+
+#############################################
+# Utility command for edit_cache
+
+build _deps/nlohmann_json-build/CMakeFiles/edit_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build\_deps\nlohmann_json-build && D:\CMake\bin\cmake-gui.exe -SD:\PixelGame -BD:\PixelGame\build"
+  DESC = Running CMake cache editor...
+  pool = console
+  restat = 1
+
+build _deps/nlohmann_json-build/edit_cache: phony _deps/nlohmann_json-build/CMakeFiles/edit_cache.util
+
+
+#############################################
+# Utility command for rebuild_cache
+
+build _deps/nlohmann_json-build/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build\_deps\nlohmann_json-build && D:\CMake\bin\cmake.exe --regenerate-during-build -SD:\PixelGame -BD:\PixelGame\build"
+  DESC = Running CMake to regenerate build system...
+  pool = console
+  restat = 1
+
+build _deps/nlohmann_json-build/rebuild_cache: phony _deps/nlohmann_json-build/CMakeFiles/rebuild_cache.util
+
+
+#############################################
+# Utility command for list_install_components
+
+build _deps/nlohmann_json-build/list_install_components: phony
+
+
+#############################################
+# Utility command for install
+
+build _deps/nlohmann_json-build/CMakeFiles/install.util: CUSTOM_COMMAND _deps/nlohmann_json-build/all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build\_deps\nlohmann_json-build && D:\CMake\bin\cmake.exe -P cmake_install.cmake"
+  DESC = Install the project...
+  pool = console
+  restat = 1
+
+build _deps/nlohmann_json-build/install: phony _deps/nlohmann_json-build/CMakeFiles/install.util
+
+
+#############################################
+# Utility command for install/local
+
+build _deps/nlohmann_json-build/CMakeFiles/install/local.util: CUSTOM_COMMAND _deps/nlohmann_json-build/all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build\_deps\nlohmann_json-build && D:\CMake\bin\cmake.exe -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake"
+  DESC = Installing only the local directory...
+  pool = console
+  restat = 1
+
+build _deps/nlohmann_json-build/install/local: phony _deps/nlohmann_json-build/CMakeFiles/install/local.util
+
+
+#############################################
+# Utility command for install/strip
+
+build _deps/nlohmann_json-build/CMakeFiles/install/strip.util: CUSTOM_COMMAND _deps/nlohmann_json-build/all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build\_deps\nlohmann_json-build && D:\CMake\bin\cmake.exe -DCMAKE_INSTALL_DO_STRIP=1 -P cmake_install.cmake"
+  DESC = Installing the project stripped...
+  pool = console
+  restat = 1
+
+build _deps/nlohmann_json-build/install/strip: phony _deps/nlohmann_json-build/CMakeFiles/install/strip.util
+
+# =============================================================================
+# Write statements declared in CMakeLists.txt:
+# D:/PixelGame/CMakeLists.txt
+# =============================================================================
+
+
+#############################################
+# Utility command for uninstall
+
+build _deps/raylib-build/uninstall: phony _deps/raylib-build/CMakeFiles/uninstall
+
+
+#############################################
+# Utility command for package
+
+build _deps/raylib-build/CMakeFiles/package.util: CUSTOM_COMMAND _deps/raylib-build/all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build && D:\CMake\bin\cpack.exe --config ./CPackConfig.cmake"
+  DESC = Run CPack packaging tool...
+  pool = console
+  restat = 1
+
+build _deps/raylib-build/package: phony _deps/raylib-build/CMakeFiles/package.util
+
+
+#############################################
+# Utility command for package_source
+
+build _deps/raylib-build/CMakeFiles/package_source.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build && D:\CMake\bin\cpack.exe --config ./CPackSourceConfig.cmake"
+  DESC = Run CPack packaging tool for source...
+  pool = console
+  restat = 1
+
+build _deps/raylib-build/package_source: phony _deps/raylib-build/CMakeFiles/package_source.util
+
+
+#############################################
+# Utility command for edit_cache
+
+build _deps/raylib-build/CMakeFiles/edit_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build\_deps\raylib-build && D:\CMake\bin\cmake-gui.exe -SD:\PixelGame -BD:\PixelGame\build"
+  DESC = Running CMake cache editor...
+  pool = console
+  restat = 1
+
+build _deps/raylib-build/edit_cache: phony _deps/raylib-build/CMakeFiles/edit_cache.util
+
+
+#############################################
+# Utility command for rebuild_cache
+
+build _deps/raylib-build/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build\_deps\raylib-build && D:\CMake\bin\cmake.exe --regenerate-during-build -SD:\PixelGame -BD:\PixelGame\build"
+  DESC = Running CMake to regenerate build system...
+  pool = console
+  restat = 1
+
+build _deps/raylib-build/rebuild_cache: phony _deps/raylib-build/CMakeFiles/rebuild_cache.util
+
+
+#############################################
+# Utility command for list_install_components
+
+build _deps/raylib-build/list_install_components: phony
+
+
+#############################################
+# Utility command for install
+
+build _deps/raylib-build/CMakeFiles/install.util: CUSTOM_COMMAND _deps/raylib-build/all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build\_deps\raylib-build && D:\CMake\bin\cmake.exe -P cmake_install.cmake"
+  DESC = Install the project...
+  pool = console
+  restat = 1
+
+build _deps/raylib-build/install: phony _deps/raylib-build/CMakeFiles/install.util
+
+
+#############################################
+# Utility command for install/local
+
+build _deps/raylib-build/CMakeFiles/install/local.util: CUSTOM_COMMAND _deps/raylib-build/all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build\_deps\raylib-build && D:\CMake\bin\cmake.exe -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake"
+  DESC = Installing only the local directory...
+  pool = console
+  restat = 1
+
+build _deps/raylib-build/install/local: phony _deps/raylib-build/CMakeFiles/install/local.util
+
+
+#############################################
+# Utility command for install/strip
+
+build _deps/raylib-build/CMakeFiles/install/strip.util: CUSTOM_COMMAND _deps/raylib-build/all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build\_deps\raylib-build && D:\CMake\bin\cmake.exe -DCMAKE_INSTALL_DO_STRIP=1 -P cmake_install.cmake"
+  DESC = Installing the project stripped...
+  pool = console
+  restat = 1
+
+build _deps/raylib-build/install/strip: phony _deps/raylib-build/CMakeFiles/install/strip.util
+
+
+#############################################
+# Custom command for _deps\raylib-build\CMakeFiles\uninstall
+
+build _deps/raylib-build/CMakeFiles/uninstall | ${cmake_ninja_workdir}_deps/raylib-build/CMakeFiles/uninstall: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build\_deps\raylib-build && D:\CMake\bin\cmake.exe -P D:/PixelGame/build/_deps/raylib-build/cmake_uninstall.cmake"
+
+# =============================================================================
+# Write statements declared in CMakeLists.txt:
+# D:/PixelGame/build/_deps/raylib-src/CMakeLists.txt
+# =============================================================================
+
+# =============================================================================
+# Object build statements for STATIC_LIBRARY target raylib
+
+
+#############################################
+# Order-only phony target for raylib
+
+build cmake_object_order_depends_target_raylib: phony || cmake_object_order_depends_target_glfw
+
+build _deps/raylib-build/raylib/CMakeFiles/raylib.dir/raudio.c.obj: C_COMPILER__raylib_unscanned_Debug D$:/PixelGame/build/_deps/raylib-src/src/raudio.c || cmake_object_order_depends_target_raylib
+  CONFIG = Debug
+  DEFINES = -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -D_CRT_SECURE_NO_WARNINGS
+  DEP_FILE = _deps\raylib-build\raylib\CMakeFiles\raylib.dir\raudio.c.obj.d
+  FLAGS = -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=gnu99
+  INCLUDES = -ID:/PixelGame/build/_deps/raylib-src/src -isystem D:/PixelGame/build/_deps/raylib-src/src/external/glfw/include
+  OBJECT_DIR = _deps\raylib-build\raylib\CMakeFiles\raylib.dir
+  OBJECT_FILE_DIR = _deps\raylib-build\raylib\CMakeFiles\raylib.dir
+  TARGET_SUPPORT_DIR = _deps\raylib-build\raylib\CMakeFiles\raylib.dir
+
+build _deps/raylib-build/raylib/CMakeFiles/raylib.dir/rcore.c.obj: C_COMPILER__raylib_unscanned_Debug D$:/PixelGame/build/_deps/raylib-src/src/rcore.c || cmake_object_order_depends_target_raylib
+  CONFIG = Debug
+  DEFINES = -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -D_CRT_SECURE_NO_WARNINGS
+  DEP_FILE = _deps\raylib-build\raylib\CMakeFiles\raylib.dir\rcore.c.obj.d
+  FLAGS = -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=gnu99
+  INCLUDES = -ID:/PixelGame/build/_deps/raylib-src/src -isystem D:/PixelGame/build/_deps/raylib-src/src/external/glfw/include
+  OBJECT_DIR = _deps\raylib-build\raylib\CMakeFiles\raylib.dir
+  OBJECT_FILE_DIR = _deps\raylib-build\raylib\CMakeFiles\raylib.dir
+  TARGET_SUPPORT_DIR = _deps\raylib-build\raylib\CMakeFiles\raylib.dir
+
+build _deps/raylib-build/raylib/CMakeFiles/raylib.dir/rmodels.c.obj: C_COMPILER__raylib_unscanned_Debug D$:/PixelGame/build/_deps/raylib-src/src/rmodels.c || cmake_object_order_depends_target_raylib
+  CONFIG = Debug
+  DEFINES = -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -D_CRT_SECURE_NO_WARNINGS
+  DEP_FILE = _deps\raylib-build\raylib\CMakeFiles\raylib.dir\rmodels.c.obj.d
+  FLAGS = -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=gnu99
+  INCLUDES = -ID:/PixelGame/build/_deps/raylib-src/src -isystem D:/PixelGame/build/_deps/raylib-src/src/external/glfw/include
+  OBJECT_DIR = _deps\raylib-build\raylib\CMakeFiles\raylib.dir
+  OBJECT_FILE_DIR = _deps\raylib-build\raylib\CMakeFiles\raylib.dir
+  TARGET_SUPPORT_DIR = _deps\raylib-build\raylib\CMakeFiles\raylib.dir
+
+build _deps/raylib-build/raylib/CMakeFiles/raylib.dir/rshapes.c.obj: C_COMPILER__raylib_unscanned_Debug D$:/PixelGame/build/_deps/raylib-src/src/rshapes.c || cmake_object_order_depends_target_raylib
+  CONFIG = Debug
+  DEFINES = -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -D_CRT_SECURE_NO_WARNINGS
+  DEP_FILE = _deps\raylib-build\raylib\CMakeFiles\raylib.dir\rshapes.c.obj.d
+  FLAGS = -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=gnu99
+  INCLUDES = -ID:/PixelGame/build/_deps/raylib-src/src -isystem D:/PixelGame/build/_deps/raylib-src/src/external/glfw/include
+  OBJECT_DIR = _deps\raylib-build\raylib\CMakeFiles\raylib.dir
+  OBJECT_FILE_DIR = _deps\raylib-build\raylib\CMakeFiles\raylib.dir
+  TARGET_SUPPORT_DIR = _deps\raylib-build\raylib\CMakeFiles\raylib.dir
+
+build _deps/raylib-build/raylib/CMakeFiles/raylib.dir/rtext.c.obj: C_COMPILER__raylib_unscanned_Debug D$:/PixelGame/build/_deps/raylib-src/src/rtext.c || cmake_object_order_depends_target_raylib
+  CONFIG = Debug
+  DEFINES = -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -D_CRT_SECURE_NO_WARNINGS
+  DEP_FILE = _deps\raylib-build\raylib\CMakeFiles\raylib.dir\rtext.c.obj.d
+  FLAGS = -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=gnu99
+  INCLUDES = -ID:/PixelGame/build/_deps/raylib-src/src -isystem D:/PixelGame/build/_deps/raylib-src/src/external/glfw/include
+  OBJECT_DIR = _deps\raylib-build\raylib\CMakeFiles\raylib.dir
+  OBJECT_FILE_DIR = _deps\raylib-build\raylib\CMakeFiles\raylib.dir
+  TARGET_SUPPORT_DIR = _deps\raylib-build\raylib\CMakeFiles\raylib.dir
+
+build _deps/raylib-build/raylib/CMakeFiles/raylib.dir/rtextures.c.obj: C_COMPILER__raylib_unscanned_Debug D$:/PixelGame/build/_deps/raylib-src/src/rtextures.c || cmake_object_order_depends_target_raylib
+  CONFIG = Debug
+  DEFINES = -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -D_CRT_SECURE_NO_WARNINGS
+  DEP_FILE = _deps\raylib-build\raylib\CMakeFiles\raylib.dir\rtextures.c.obj.d
+  FLAGS = -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=gnu99
+  INCLUDES = -ID:/PixelGame/build/_deps/raylib-src/src -isystem D:/PixelGame/build/_deps/raylib-src/src/external/glfw/include
+  OBJECT_DIR = _deps\raylib-build\raylib\CMakeFiles\raylib.dir
+  OBJECT_FILE_DIR = _deps\raylib-build\raylib\CMakeFiles\raylib.dir
+  TARGET_SUPPORT_DIR = _deps\raylib-build\raylib\CMakeFiles\raylib.dir
+
+build _deps/raylib-build/raylib/CMakeFiles/raylib.dir/utils.c.obj: C_COMPILER__raylib_unscanned_Debug D$:/PixelGame/build/_deps/raylib-src/src/utils.c || cmake_object_order_depends_target_raylib
+  CONFIG = Debug
+  DEFINES = -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -D_CRT_SECURE_NO_WARNINGS
+  DEP_FILE = _deps\raylib-build\raylib\CMakeFiles\raylib.dir\utils.c.obj.d
+  FLAGS = -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=gnu99
+  INCLUDES = -ID:/PixelGame/build/_deps/raylib-src/src -isystem D:/PixelGame/build/_deps/raylib-src/src/external/glfw/include
+  OBJECT_DIR = _deps\raylib-build\raylib\CMakeFiles\raylib.dir
+  OBJECT_FILE_DIR = _deps\raylib-build\raylib\CMakeFiles\raylib.dir
+  TARGET_SUPPORT_DIR = _deps\raylib-build\raylib\CMakeFiles\raylib.dir
+
+
+# =============================================================================
+# Link build statements for STATIC_LIBRARY target raylib
+
+
+#############################################
+# Link the static library _deps\raylib-build\raylib\libraylib.a
+
+build _deps/raylib-build/raylib/libraylib.a: C_STATIC_LIBRARY_LINKER__raylib_Debug _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/context.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/init.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/input.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/monitor.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/platform.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/vulkan.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/window.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/egl_context.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/osmesa_context.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/null_init.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/null_monitor.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/null_window.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/null_joystick.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_module.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_time.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_thread.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_init.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_joystick.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_monitor.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_window.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/wgl_context.c.obj _deps/raylib-build/raylib/CMakeFiles/raylib.dir/raudio.c.obj _deps/raylib-build/raylib/CMakeFiles/raylib.dir/rcore.c.obj _deps/raylib-build/raylib/CMakeFiles/raylib.dir/rmodels.c.obj _deps/raylib-build/raylib/CMakeFiles/raylib.dir/rshapes.c.obj _deps/raylib-build/raylib/CMakeFiles/raylib.dir/rtext.c.obj _deps/raylib-build/raylib/CMakeFiles/raylib.dir/rtextures.c.obj _deps/raylib-build/raylib/CMakeFiles/raylib.dir/utils.c.obj || _deps/raylib-build/raylib/external/glfw/src/glfw
+  CONFIG = Debug
+  LANGUAGE_COMPILE_FLAGS = -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g
+  OBJECT_DIR = _deps\raylib-build\raylib\CMakeFiles\raylib.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_FILE = _deps\raylib-build\raylib\libraylib.a
+  TARGET_PDB = raylib.a.dbg
+  TARGET_SUPPORT_DIR = _deps\raylib-build\raylib\CMakeFiles\raylib.dir
+
+
+#############################################
+# Utility command for package
+
+build _deps/raylib-build/raylib/CMakeFiles/package.util: CUSTOM_COMMAND _deps/raylib-build/raylib/all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build && D:\CMake\bin\cpack.exe --config ./CPackConfig.cmake"
+  DESC = Run CPack packaging tool...
+  pool = console
+  restat = 1
+
+build _deps/raylib-build/raylib/package: phony _deps/raylib-build/raylib/CMakeFiles/package.util
+
+
+#############################################
+# Utility command for package_source
+
+build _deps/raylib-build/raylib/CMakeFiles/package_source.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build && D:\CMake\bin\cpack.exe --config ./CPackSourceConfig.cmake"
+  DESC = Run CPack packaging tool for source...
+  pool = console
+  restat = 1
+
+build _deps/raylib-build/raylib/package_source: phony _deps/raylib-build/raylib/CMakeFiles/package_source.util
+
+
+#############################################
+# Utility command for edit_cache
+
+build _deps/raylib-build/raylib/CMakeFiles/edit_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build\_deps\raylib-build\raylib && D:\CMake\bin\cmake-gui.exe -SD:\PixelGame -BD:\PixelGame\build"
+  DESC = Running CMake cache editor...
+  pool = console
+  restat = 1
+
+build _deps/raylib-build/raylib/edit_cache: phony _deps/raylib-build/raylib/CMakeFiles/edit_cache.util
+
+
+#############################################
+# Utility command for rebuild_cache
+
+build _deps/raylib-build/raylib/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build\_deps\raylib-build\raylib && D:\CMake\bin\cmake.exe --regenerate-during-build -SD:\PixelGame -BD:\PixelGame\build"
+  DESC = Running CMake to regenerate build system...
+  pool = console
+  restat = 1
+
+build _deps/raylib-build/raylib/rebuild_cache: phony _deps/raylib-build/raylib/CMakeFiles/rebuild_cache.util
+
+
+#############################################
+# Utility command for list_install_components
+
+build _deps/raylib-build/raylib/list_install_components: phony
+
+
+#############################################
+# Utility command for install
+
+build _deps/raylib-build/raylib/CMakeFiles/install.util: CUSTOM_COMMAND _deps/raylib-build/raylib/all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build\_deps\raylib-build\raylib && D:\CMake\bin\cmake.exe -P cmake_install.cmake"
+  DESC = Install the project...
+  pool = console
+  restat = 1
+
+build _deps/raylib-build/raylib/install: phony _deps/raylib-build/raylib/CMakeFiles/install.util
+
+
+#############################################
+# Utility command for install/local
+
+build _deps/raylib-build/raylib/CMakeFiles/install/local.util: CUSTOM_COMMAND _deps/raylib-build/raylib/all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build\_deps\raylib-build\raylib && D:\CMake\bin\cmake.exe -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake"
+  DESC = Installing only the local directory...
+  pool = console
+  restat = 1
+
+build _deps/raylib-build/raylib/install/local: phony _deps/raylib-build/raylib/CMakeFiles/install/local.util
+
+
+#############################################
+# Utility command for install/strip
+
+build _deps/raylib-build/raylib/CMakeFiles/install/strip.util: CUSTOM_COMMAND _deps/raylib-build/raylib/all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build\_deps\raylib-build\raylib && D:\CMake\bin\cmake.exe -DCMAKE_INSTALL_DO_STRIP=1 -P cmake_install.cmake"
+  DESC = Installing the project stripped...
+  pool = console
+  restat = 1
+
+build _deps/raylib-build/raylib/install/strip: phony _deps/raylib-build/raylib/CMakeFiles/install/strip.util
+
+# =============================================================================
+# Write statements declared in CMakeLists.txt:
+# D:/PixelGame/build/_deps/raylib-src/cmake/GlfwImport.cmake
+# =============================================================================
+
+
+#############################################
+# Utility command for package
+
+build _deps/raylib-build/raylib/external/glfw/CMakeFiles/package.util: CUSTOM_COMMAND _deps/raylib-build/raylib/external/glfw/all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build && D:\CMake\bin\cpack.exe --config ./CPackConfig.cmake"
+  DESC = Run CPack packaging tool...
+  pool = console
+  restat = 1
+
+build _deps/raylib-build/raylib/external/glfw/package: phony _deps/raylib-build/raylib/external/glfw/CMakeFiles/package.util
+
+
+#############################################
+# Utility command for package_source
+
+build _deps/raylib-build/raylib/external/glfw/CMakeFiles/package_source.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build && D:\CMake\bin\cpack.exe --config ./CPackSourceConfig.cmake"
+  DESC = Run CPack packaging tool for source...
+  pool = console
+  restat = 1
+
+build _deps/raylib-build/raylib/external/glfw/package_source: phony _deps/raylib-build/raylib/external/glfw/CMakeFiles/package_source.util
+
+
+#############################################
+# Utility command for edit_cache
+
+build _deps/raylib-build/raylib/external/glfw/CMakeFiles/edit_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build\_deps\raylib-build\raylib\external\glfw && D:\CMake\bin\cmake-gui.exe -SD:\PixelGame -BD:\PixelGame\build"
+  DESC = Running CMake cache editor...
+  pool = console
+  restat = 1
+
+build _deps/raylib-build/raylib/external/glfw/edit_cache: phony _deps/raylib-build/raylib/external/glfw/CMakeFiles/edit_cache.util
+
+
+#############################################
+# Utility command for rebuild_cache
+
+build _deps/raylib-build/raylib/external/glfw/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build\_deps\raylib-build\raylib\external\glfw && D:\CMake\bin\cmake.exe --regenerate-during-build -SD:\PixelGame -BD:\PixelGame\build"
+  DESC = Running CMake to regenerate build system...
+  pool = console
+  restat = 1
+
+build _deps/raylib-build/raylib/external/glfw/rebuild_cache: phony _deps/raylib-build/raylib/external/glfw/CMakeFiles/rebuild_cache.util
+
+
+#############################################
+# Utility command for list_install_components
+
+build _deps/raylib-build/raylib/external/glfw/list_install_components: phony
+
+
+#############################################
+# Utility command for install
+
+build _deps/raylib-build/raylib/external/glfw/CMakeFiles/install.util: CUSTOM_COMMAND _deps/raylib-build/raylib/external/glfw/all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build\_deps\raylib-build\raylib\external\glfw && D:\CMake\bin\cmake.exe -P cmake_install.cmake"
+  DESC = Install the project...
+  pool = console
+  restat = 1
+
+build _deps/raylib-build/raylib/external/glfw/install: phony _deps/raylib-build/raylib/external/glfw/CMakeFiles/install.util
+
+
+#############################################
+# Utility command for install/local
+
+build _deps/raylib-build/raylib/external/glfw/CMakeFiles/install/local.util: CUSTOM_COMMAND _deps/raylib-build/raylib/external/glfw/all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build\_deps\raylib-build\raylib\external\glfw && D:\CMake\bin\cmake.exe -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake"
+  DESC = Installing only the local directory...
+  pool = console
+  restat = 1
+
+build _deps/raylib-build/raylib/external/glfw/install/local: phony _deps/raylib-build/raylib/external/glfw/CMakeFiles/install/local.util
+
+
+#############################################
+# Utility command for install/strip
+
+build _deps/raylib-build/raylib/external/glfw/CMakeFiles/install/strip.util: CUSTOM_COMMAND _deps/raylib-build/raylib/external/glfw/all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build\_deps\raylib-build\raylib\external\glfw && D:\CMake\bin\cmake.exe -DCMAKE_INSTALL_DO_STRIP=1 -P cmake_install.cmake"
+  DESC = Installing the project stripped...
+  pool = console
+  restat = 1
+
+build _deps/raylib-build/raylib/external/glfw/install/strip: phony _deps/raylib-build/raylib/external/glfw/CMakeFiles/install/strip.util
+
+# =============================================================================
+# Write statements declared in CMakeLists.txt:
+# D:/PixelGame/build/_deps/raylib-src/src/external/glfw/CMakeLists.txt
+# =============================================================================
+
+# =============================================================================
+# Object build statements for OBJECT_LIBRARY target glfw
+
+
+#############################################
+# Order-only phony target for glfw
+
+build cmake_object_order_depends_target_glfw: phony || .
+
+build _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/context.c.obj: C_COMPILER__glfw_unscanned_Debug D$:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/context.c || cmake_object_order_depends_target_glfw
+  CONFIG = Debug
+  DEFINES = -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE
+  DEP_FILE = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir\context.c.obj.d
+  FLAGS = -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall
+  INCLUDES = -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src
+  OBJECT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  OBJECT_FILE_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  TARGET_SUPPORT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+
+build _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/init.c.obj: C_COMPILER__glfw_unscanned_Debug D$:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/init.c || cmake_object_order_depends_target_glfw
+  CONFIG = Debug
+  DEFINES = -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE
+  DEP_FILE = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir\init.c.obj.d
+  FLAGS = -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall
+  INCLUDES = -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src
+  OBJECT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  OBJECT_FILE_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  TARGET_SUPPORT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+
+build _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/input.c.obj: C_COMPILER__glfw_unscanned_Debug D$:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/input.c || cmake_object_order_depends_target_glfw
+  CONFIG = Debug
+  DEFINES = -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE
+  DEP_FILE = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir\input.c.obj.d
+  FLAGS = -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall
+  INCLUDES = -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src
+  OBJECT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  OBJECT_FILE_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  TARGET_SUPPORT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+
+build _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/monitor.c.obj: C_COMPILER__glfw_unscanned_Debug D$:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/monitor.c || cmake_object_order_depends_target_glfw
+  CONFIG = Debug
+  DEFINES = -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE
+  DEP_FILE = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir\monitor.c.obj.d
+  FLAGS = -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall
+  INCLUDES = -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src
+  OBJECT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  OBJECT_FILE_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  TARGET_SUPPORT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+
+build _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/platform.c.obj: C_COMPILER__glfw_unscanned_Debug D$:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/platform.c || cmake_object_order_depends_target_glfw
+  CONFIG = Debug
+  DEFINES = -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE
+  DEP_FILE = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir\platform.c.obj.d
+  FLAGS = -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall
+  INCLUDES = -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src
+  OBJECT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  OBJECT_FILE_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  TARGET_SUPPORT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+
+build _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/vulkan.c.obj: C_COMPILER__glfw_unscanned_Debug D$:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/vulkan.c || cmake_object_order_depends_target_glfw
+  CONFIG = Debug
+  DEFINES = -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE
+  DEP_FILE = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir\vulkan.c.obj.d
+  FLAGS = -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall
+  INCLUDES = -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src
+  OBJECT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  OBJECT_FILE_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  TARGET_SUPPORT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+
+build _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/window.c.obj: C_COMPILER__glfw_unscanned_Debug D$:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/window.c || cmake_object_order_depends_target_glfw
+  CONFIG = Debug
+  DEFINES = -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE
+  DEP_FILE = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir\window.c.obj.d
+  FLAGS = -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall
+  INCLUDES = -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src
+  OBJECT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  OBJECT_FILE_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  TARGET_SUPPORT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+
+build _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/egl_context.c.obj: C_COMPILER__glfw_unscanned_Debug D$:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/egl_context.c || cmake_object_order_depends_target_glfw
+  CONFIG = Debug
+  DEFINES = -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE
+  DEP_FILE = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir\egl_context.c.obj.d
+  FLAGS = -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall
+  INCLUDES = -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src
+  OBJECT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  OBJECT_FILE_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  TARGET_SUPPORT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+
+build _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/osmesa_context.c.obj: C_COMPILER__glfw_unscanned_Debug D$:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/osmesa_context.c || cmake_object_order_depends_target_glfw
+  CONFIG = Debug
+  DEFINES = -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE
+  DEP_FILE = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir\osmesa_context.c.obj.d
+  FLAGS = -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall
+  INCLUDES = -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src
+  OBJECT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  OBJECT_FILE_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  TARGET_SUPPORT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+
+build _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/null_init.c.obj: C_COMPILER__glfw_unscanned_Debug D$:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/null_init.c || cmake_object_order_depends_target_glfw
+  CONFIG = Debug
+  DEFINES = -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE
+  DEP_FILE = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir\null_init.c.obj.d
+  FLAGS = -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall
+  INCLUDES = -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src
+  OBJECT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  OBJECT_FILE_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  TARGET_SUPPORT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+
+build _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/null_monitor.c.obj: C_COMPILER__glfw_unscanned_Debug D$:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/null_monitor.c || cmake_object_order_depends_target_glfw
+  CONFIG = Debug
+  DEFINES = -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE
+  DEP_FILE = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir\null_monitor.c.obj.d
+  FLAGS = -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall
+  INCLUDES = -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src
+  OBJECT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  OBJECT_FILE_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  TARGET_SUPPORT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+
+build _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/null_window.c.obj: C_COMPILER__glfw_unscanned_Debug D$:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/null_window.c || cmake_object_order_depends_target_glfw
+  CONFIG = Debug
+  DEFINES = -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE
+  DEP_FILE = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir\null_window.c.obj.d
+  FLAGS = -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall
+  INCLUDES = -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src
+  OBJECT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  OBJECT_FILE_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  TARGET_SUPPORT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+
+build _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/null_joystick.c.obj: C_COMPILER__glfw_unscanned_Debug D$:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/null_joystick.c || cmake_object_order_depends_target_glfw
+  CONFIG = Debug
+  DEFINES = -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE
+  DEP_FILE = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir\null_joystick.c.obj.d
+  FLAGS = -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall
+  INCLUDES = -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src
+  OBJECT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  OBJECT_FILE_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  TARGET_SUPPORT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+
+build _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_module.c.obj: C_COMPILER__glfw_unscanned_Debug D$:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/win32_module.c || cmake_object_order_depends_target_glfw
+  CONFIG = Debug
+  DEFINES = -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE
+  DEP_FILE = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir\win32_module.c.obj.d
+  FLAGS = -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall
+  INCLUDES = -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src
+  OBJECT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  OBJECT_FILE_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  TARGET_SUPPORT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+
+build _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_time.c.obj: C_COMPILER__glfw_unscanned_Debug D$:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/win32_time.c || cmake_object_order_depends_target_glfw
+  CONFIG = Debug
+  DEFINES = -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE
+  DEP_FILE = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir\win32_time.c.obj.d
+  FLAGS = -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall
+  INCLUDES = -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src
+  OBJECT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  OBJECT_FILE_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  TARGET_SUPPORT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+
+build _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_thread.c.obj: C_COMPILER__glfw_unscanned_Debug D$:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/win32_thread.c || cmake_object_order_depends_target_glfw
+  CONFIG = Debug
+  DEFINES = -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE
+  DEP_FILE = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir\win32_thread.c.obj.d
+  FLAGS = -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall
+  INCLUDES = -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src
+  OBJECT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  OBJECT_FILE_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  TARGET_SUPPORT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+
+build _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_init.c.obj: C_COMPILER__glfw_unscanned_Debug D$:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/win32_init.c || cmake_object_order_depends_target_glfw
+  CONFIG = Debug
+  DEFINES = -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE
+  DEP_FILE = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir\win32_init.c.obj.d
+  FLAGS = -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall
+  INCLUDES = -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src
+  OBJECT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  OBJECT_FILE_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  TARGET_SUPPORT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+
+build _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_joystick.c.obj: C_COMPILER__glfw_unscanned_Debug D$:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/win32_joystick.c || cmake_object_order_depends_target_glfw
+  CONFIG = Debug
+  DEFINES = -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE
+  DEP_FILE = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir\win32_joystick.c.obj.d
+  FLAGS = -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall
+  INCLUDES = -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src
+  OBJECT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  OBJECT_FILE_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  TARGET_SUPPORT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+
+build _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_monitor.c.obj: C_COMPILER__glfw_unscanned_Debug D$:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/win32_monitor.c || cmake_object_order_depends_target_glfw
+  CONFIG = Debug
+  DEFINES = -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE
+  DEP_FILE = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir\win32_monitor.c.obj.d
+  FLAGS = -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall
+  INCLUDES = -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src
+  OBJECT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  OBJECT_FILE_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  TARGET_SUPPORT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+
+build _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_window.c.obj: C_COMPILER__glfw_unscanned_Debug D$:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/win32_window.c || cmake_object_order_depends_target_glfw
+  CONFIG = Debug
+  DEFINES = -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE
+  DEP_FILE = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir\win32_window.c.obj.d
+  FLAGS = -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall
+  INCLUDES = -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src
+  OBJECT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  OBJECT_FILE_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  TARGET_SUPPORT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+
+build _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/wgl_context.c.obj: C_COMPILER__glfw_unscanned_Debug D$:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/wgl_context.c || cmake_object_order_depends_target_glfw
+  CONFIG = Debug
+  DEFINES = -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE
+  DEP_FILE = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir\wgl_context.c.obj.d
+  FLAGS = -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall
+  INCLUDES = -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src
+  OBJECT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  OBJECT_FILE_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+  TARGET_SUPPORT_DIR = _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\glfw.dir
+
+
+
+#############################################
+# Object library glfw
+
+build _deps/raylib-build/raylib/external/glfw/src/glfw: phony _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/context.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/init.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/input.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/monitor.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/platform.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/vulkan.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/window.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/egl_context.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/osmesa_context.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/null_init.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/null_monitor.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/null_window.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/null_joystick.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_module.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_time.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_thread.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_init.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_joystick.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_monitor.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_window.c.obj _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/wgl_context.c.obj
+
+
+#############################################
+# Utility command for update_mappings
+
+build _deps/raylib-build/raylib/external/glfw/src/update_mappings: phony _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings
+
+
+#############################################
+# Utility command for package
+
+build _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/package.util: CUSTOM_COMMAND _deps/raylib-build/raylib/external/glfw/src/all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build && D:\CMake\bin\cpack.exe --config ./CPackConfig.cmake"
+  DESC = Run CPack packaging tool...
+  pool = console
+  restat = 1
+
+build _deps/raylib-build/raylib/external/glfw/src/package: phony _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/package.util
+
+
+#############################################
+# Utility command for package_source
+
+build _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/package_source.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build && D:\CMake\bin\cpack.exe --config ./CPackSourceConfig.cmake"
+  DESC = Run CPack packaging tool for source...
+  pool = console
+  restat = 1
+
+build _deps/raylib-build/raylib/external/glfw/src/package_source: phony _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/package_source.util
+
+
+#############################################
+# Utility command for edit_cache
+
+build _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/edit_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build\_deps\raylib-build\raylib\external\glfw\src && D:\CMake\bin\cmake-gui.exe -SD:\PixelGame -BD:\PixelGame\build"
+  DESC = Running CMake cache editor...
+  pool = console
+  restat = 1
+
+build _deps/raylib-build/raylib/external/glfw/src/edit_cache: phony _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/edit_cache.util
+
+
+#############################################
+# Utility command for rebuild_cache
+
+build _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build\_deps\raylib-build\raylib\external\glfw\src && D:\CMake\bin\cmake.exe --regenerate-during-build -SD:\PixelGame -BD:\PixelGame\build"
+  DESC = Running CMake to regenerate build system...
+  pool = console
+  restat = 1
+
+build _deps/raylib-build/raylib/external/glfw/src/rebuild_cache: phony _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/rebuild_cache.util
+
+
+#############################################
+# Utility command for list_install_components
+
+build _deps/raylib-build/raylib/external/glfw/src/list_install_components: phony
+
+
+#############################################
+# Utility command for install
+
+build _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/install.util: CUSTOM_COMMAND _deps/raylib-build/raylib/external/glfw/src/all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build\_deps\raylib-build\raylib\external\glfw\src && D:\CMake\bin\cmake.exe -P cmake_install.cmake"
+  DESC = Install the project...
+  pool = console
+  restat = 1
+
+build _deps/raylib-build/raylib/external/glfw/src/install: phony _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/install.util
+
+
+#############################################
+# Utility command for install/local
+
+build _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/install/local.util: CUSTOM_COMMAND _deps/raylib-build/raylib/external/glfw/src/all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build\_deps\raylib-build\raylib\external\glfw\src && D:\CMake\bin\cmake.exe -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake"
+  DESC = Installing only the local directory...
+  pool = console
+  restat = 1
+
+build _deps/raylib-build/raylib/external/glfw/src/install/local: phony _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/install/local.util
+
+
+#############################################
+# Utility command for install/strip
+
+build _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/install/strip.util: CUSTOM_COMMAND _deps/raylib-build/raylib/external/glfw/src/all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build\_deps\raylib-build\raylib\external\glfw\src && D:\CMake\bin\cmake.exe -DCMAKE_INSTALL_DO_STRIP=1 -P cmake_install.cmake"
+  DESC = Installing the project stripped...
+  pool = console
+  restat = 1
+
+build _deps/raylib-build/raylib/external/glfw/src/install/strip: phony _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/install/strip.util
+
+
+#############################################
+# Custom command for _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\update_mappings
+
+build _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings | ${cmake_ninja_workdir}_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PixelGame\build\_deps\raylib-src\src\external\glfw\src && D:\CMake\bin\cmake.exe -P D:/PixelGame/build/_deps/raylib-src/src/external/glfw/CMake/GenerateMappings.cmake mappings.h.in mappings.h"
+  DESC = Updating gamepad mappings from upstream repository
+
+# =============================================================================
+# Target aliases.
+
+build PixelGame: phony PixelGame.exe
+
+build glfw: phony _deps/raylib-build/raylib/external/glfw/src/glfw
+
+build libraylib.a: phony _deps/raylib-build/raylib/libraylib.a
+
+build raylib: phony _deps/raylib-build/raylib/libraylib.a
+
+build uninstall: phony _deps/raylib-build/uninstall
+
+build update_mappings: phony _deps/raylib-build/raylib/external/glfw/src/update_mappings
+
+# =============================================================================
+# Folder targets.
+
+# =============================================================================
+
+#############################################
+# Folder: D:/PixelGame/build
+
+build all: phony PixelGame.exe _deps/nlohmann_json-build/all _deps/raylib-build/all
+
+# =============================================================================
+
+#############################################
+# Folder: D:/PixelGame/build/_deps/nlohmann_json-build
+
+build _deps/nlohmann_json-build/all: phony
+
+# =============================================================================
+
+#############################################
+# Folder: D:/PixelGame/build/_deps/raylib-build
+
+build _deps/raylib-build/all: phony _deps/raylib-build/raylib/all
+
+# =============================================================================
+
+#############################################
+# Folder: D:/PixelGame/build/_deps/raylib-build/raylib
+
+build _deps/raylib-build/raylib/all: phony _deps/raylib-build/raylib/libraylib.a _deps/raylib-build/raylib/external/glfw/all
+
+# =============================================================================
+
+#############################################
+# Folder: D:/PixelGame/build/_deps/raylib-build/raylib/external/glfw
+
+build _deps/raylib-build/raylib/external/glfw/all: phony _deps/raylib-build/raylib/external/glfw/src/all
+
+# =============================================================================
+
+#############################################
+# Folder: D:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src
+
+build _deps/raylib-build/raylib/external/glfw/src/all: phony _deps/raylib-build/raylib/external/glfw/src/glfw
+
+# =============================================================================
+# Built-in targets
+
+
+#############################################
+# Re-run CMake if any of its inputs changed.
+
+build build.ninja D$:/PixelGame/build/cmake_install.cmake D$:/PixelGame/build/_deps/nlohmann_json-build/cmake_install.cmake D$:/PixelGame/build/_deps/raylib-build/cmake_install.cmake D$:/PixelGame/build/_deps/raylib-build/raylib/cmake_install.cmake D$:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/cmake_install.cmake D$:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src/cmake_install.cmake D$:/PixelGame/build/_deps/raylib-build/CTestTestfile.cmake D$:/PixelGame/build/_deps/raylib-build/raylib/CTestTestfile.cmake: RERUN_CMAKE | CMakeCache.txt CMakeFiles/4.4.4/CMakeCCompiler.cmake CMakeFiles/4.4.4/CMakeCXXCompiler.cmake CMakeFiles/4.4.4/CMakeRCCompiler.cmake CMakeFiles/4.4.4/CMakeSystem.cmake D$:/CMake/share/cmake-4.4/Modules/BasicConfigVersion-SameMajorVersion.cmake.in D$:/CMake/share/cmake-4.4/Modules/CMakeCInformation.cmake D$:/CMake/share/cmake-4.4/Modules/CMakeCXXInformation.cmake D$:/CMake/share/cmake-4.4/Modules/CMakeCheckCompilerFlagCommonPatterns.cmake D$:/CMake/share/cmake-4.4/Modules/CMakeCommonLanguageInclude.cmake D$:/CMake/share/cmake-4.4/Modules/CMakeDependentOption.cmake D$:/CMake/share/cmake-4.4/Modules/CMakeGenericSystem.cmake D$:/CMake/share/cmake-4.4/Modules/CMakeInitializeConfigs.cmake D$:/CMake/share/cmake-4.4/Modules/CMakeLanguageInformation.cmake D$:/CMake/share/cmake-4.4/Modules/CMakePackageConfigHelpers.cmake D$:/CMake/share/cmake-4.4/Modules/CMakeRCInformation.cmake D$:/CMake/share/cmake-4.4/Modules/CMakeSystemSpecificInformation.cmake D$:/CMake/share/cmake-4.4/Modules/CMakeSystemSpecificInitialize.cmake D$:/CMake/share/cmake-4.4/Modules/CPack.cmake D$:/CMake/share/cmake-4.4/Modules/CPackComponent.cmake D$:/CMake/share/cmake-4.4/Modules/CheckCCompilerFlag.cmake D$:/CMake/share/cmake-4.4/Modules/CheckCSourceCompiles.cmake D$:/CMake/share/cmake-4.4/Modules/CheckIncludeFile.cmake D$:/CMake/share/cmake-4.4/Modules/CheckLibraryExists.cmake D$:/CMake/share/cmake-4.4/Modules/Compiler/CMakeCommonCompilerMacros.cmake D$:/CMake/share/cmake-4.4/Modules/Compiler/GNU-C.cmake D$:/CMake/share/cmake-4.4/Modules/Compiler/GNU-CXX.cmake D$:/CMake/share/cmake-4.4/Modules/Compiler/GNU.cmake D$:/CMake/share/cmake-4.4/Modules/ExternalProject.cmake D$:/CMake/share/cmake-4.4/Modules/ExternalProject/shared_internal_commands.cmake D$:/CMake/share/cmake-4.4/Modules/FetchContent.cmake D$:/CMake/share/cmake-4.4/Modules/FetchContent/CMakeLists.cmake.in D$:/CMake/share/cmake-4.4/Modules/FindOpenGL.cmake D$:/CMake/share/cmake-4.4/Modules/FindPackageHandleStandardArgs.cmake D$:/CMake/share/cmake-4.4/Modules/FindPackageMessage.cmake D$:/CMake/share/cmake-4.4/Modules/FindThreads.cmake D$:/CMake/share/cmake-4.4/Modules/GNUInstallDirs.cmake D$:/CMake/share/cmake-4.4/Modules/Internal/CMakeCLinkerInformation.cmake D$:/CMake/share/cmake-4.4/Modules/Internal/CMakeCXXLinkerInformation.cmake D$:/CMake/share/cmake-4.4/Modules/Internal/CMakeCommonLinkerInformation.cmake D$:/CMake/share/cmake-4.4/Modules/Internal/CheckCommon.cmake D$:/CMake/share/cmake-4.4/Modules/Internal/CheckCompilerFlag.cmake D$:/CMake/share/cmake-4.4/Modules/Internal/CheckFlagCommonConfig.cmake D$:/CMake/share/cmake-4.4/Modules/Internal/CheckSourceCompiles.cmake D$:/CMake/share/cmake-4.4/Modules/Linker/GNU-C.cmake D$:/CMake/share/cmake-4.4/Modules/Linker/GNU-CXX.cmake D$:/CMake/share/cmake-4.4/Modules/Linker/GNU.cmake D$:/CMake/share/cmake-4.4/Modules/Platform/Linker/GNU.cmake D$:/CMake/share/cmake-4.4/Modules/Platform/Linker/Windows-GNU-C.cmake D$:/CMake/share/cmake-4.4/Modules/Platform/Linker/Windows-GNU-CXX.cmake D$:/CMake/share/cmake-4.4/Modules/Platform/Linker/Windows-GNU.cmake D$:/CMake/share/cmake-4.4/Modules/Platform/Windows-GNU-C-ABI.cmake D$:/CMake/share/cmake-4.4/Modules/Platform/Windows-GNU-C.cmake D$:/CMake/share/cmake-4.4/Modules/Platform/Windows-GNU-CXX-ABI.cmake D$:/CMake/share/cmake-4.4/Modules/Platform/Windows-GNU-CXX.cmake D$:/CMake/share/cmake-4.4/Modules/Platform/Windows-GNU.cmake D$:/CMake/share/cmake-4.4/Modules/Platform/Windows-Initialize.cmake D$:/CMake/share/cmake-4.4/Modules/Platform/Windows-windres.cmake D$:/CMake/share/cmake-4.4/Modules/Platform/Windows.cmake D$:/CMake/share/cmake-4.4/Modules/Platform/WindowsPaths.cmake D$:/CMake/share/cmake-4.4/Modules/WriteBasicConfigVersionFile.cmake D$:/CMake/share/cmake-4.4/Templates/CPackConfig.cmake.in D$:/PixelGame/CMakeLists.txt _deps/nlohmann_json-src/CMakeLists.txt _deps/nlohmann_json-src/cmake/config.cmake.in _deps/nlohmann_json-src/cmake/nlohmann_jsonConfigVersion.cmake.in _deps/nlohmann_json-src/cmake/pkg-config.pc.in _deps/raylib-src/CMakeLists.txt _deps/raylib-src/CMakeOptions.txt _deps/raylib-src/cmake/AddIfFlagCompiles.cmake _deps/raylib-src/cmake/CompileDefinitions.cmake _deps/raylib-src/cmake/CompilerFlags.cmake _deps/raylib-src/cmake/EnumOption.cmake _deps/raylib-src/cmake/GlfwImport.cmake _deps/raylib-src/cmake/InstallConfigurations.cmake _deps/raylib-src/cmake/JoinPaths.cmake _deps/raylib-src/cmake/LibraryConfigurations.cmake _deps/raylib-src/cmake/LibraryPathToLinkerFlags.cmake _deps/raylib-src/cmake/PackConfigurations.cmake _deps/raylib-src/cmake/ParseConfigHeader.cmake _deps/raylib-src/cmake/PopulateConfigVariablesLocally.cmake _deps/raylib-src/cmake/Uninstall.cmake _deps/raylib-src/cmake/raylib-config-version.cmake _deps/raylib-src/raylib.pc.in _deps/raylib-src/src/CMakeLists.txt _deps/raylib-src/src/external/glfw/CMakeLists.txt _deps/raylib-src/src/external/glfw/CMake/glfw3.pc.in _deps/raylib-src/src/external/glfw/CMake/glfw3Config.cmake.in _deps/raylib-src/src/external/glfw/src/CMakeLists.txt
+  pool = console
+
+
+#############################################
+# A missing CMake input file is not an error.
+
+build CMakeCache.txt CMakeFiles/4.4.4/CMakeCCompiler.cmake CMakeFiles/4.4.4/CMakeCXXCompiler.cmake CMakeFiles/4.4.4/CMakeRCCompiler.cmake CMakeFiles/4.4.4/CMakeSystem.cmake D$:/CMake/share/cmake-4.4/Modules/BasicConfigVersion-SameMajorVersion.cmake.in D$:/CMake/share/cmake-4.4/Modules/CMakeCInformation.cmake D$:/CMake/share/cmake-4.4/Modules/CMakeCXXInformation.cmake D$:/CMake/share/cmake-4.4/Modules/CMakeCheckCompilerFlagCommonPatterns.cmake D$:/CMake/share/cmake-4.4/Modules/CMakeCommonLanguageInclude.cmake D$:/CMake/share/cmake-4.4/Modules/CMakeDependentOption.cmake D$:/CMake/share/cmake-4.4/Modules/CMakeGenericSystem.cmake D$:/CMake/share/cmake-4.4/Modules/CMakeInitializeConfigs.cmake D$:/CMake/share/cmake-4.4/Modules/CMakeLanguageInformation.cmake D$:/CMake/share/cmake-4.4/Modules/CMakePackageConfigHelpers.cmake D$:/CMake/share/cmake-4.4/Modules/CMakeRCInformation.cmake D$:/CMake/share/cmake-4.4/Modules/CMakeSystemSpecificInformation.cmake D$:/CMake/share/cmake-4.4/Modules/CMakeSystemSpecificInitialize.cmake D$:/CMake/share/cmake-4.4/Modules/CPack.cmake D$:/CMake/share/cmake-4.4/Modules/CPackComponent.cmake D$:/CMake/share/cmake-4.4/Modules/CheckCCompilerFlag.cmake D$:/CMake/share/cmake-4.4/Modules/CheckCSourceCompiles.cmake D$:/CMake/share/cmake-4.4/Modules/CheckIncludeFile.cmake D$:/CMake/share/cmake-4.4/Modules/CheckLibraryExists.cmake D$:/CMake/share/cmake-4.4/Modules/Compiler/CMakeCommonCompilerMacros.cmake D$:/CMake/share/cmake-4.4/Modules/Compiler/GNU-C.cmake D$:/CMake/share/cmake-4.4/Modules/Compiler/GNU-CXX.cmake D$:/CMake/share/cmake-4.4/Modules/Compiler/GNU.cmake D$:/CMake/share/cmake-4.4/Modules/ExternalProject.cmake D$:/CMake/share/cmake-4.4/Modules/ExternalProject/shared_internal_commands.cmake D$:/CMake/share/cmake-4.4/Modules/FetchContent.cmake D$:/CMake/share/cmake-4.4/Modules/FetchContent/CMakeLists.cmake.in D$:/CMake/share/cmake-4.4/Modules/FindOpenGL.cmake D$:/CMake/share/cmake-4.4/Modules/FindPackageHandleStandardArgs.cmake D$:/CMake/share/cmake-4.4/Modules/FindPackageMessage.cmake D$:/CMake/share/cmake-4.4/Modules/FindThreads.cmake D$:/CMake/share/cmake-4.4/Modules/GNUInstallDirs.cmake D$:/CMake/share/cmake-4.4/Modules/Internal/CMakeCLinkerInformation.cmake D$:/CMake/share/cmake-4.4/Modules/Internal/CMakeCXXLinkerInformation.cmake D$:/CMake/share/cmake-4.4/Modules/Internal/CMakeCommonLinkerInformation.cmake D$:/CMake/share/cmake-4.4/Modules/Internal/CheckCommon.cmake D$:/CMake/share/cmake-4.4/Modules/Internal/CheckCompilerFlag.cmake D$:/CMake/share/cmake-4.4/Modules/Internal/CheckFlagCommonConfig.cmake D$:/CMake/share/cmake-4.4/Modules/Internal/CheckSourceCompiles.cmake D$:/CMake/share/cmake-4.4/Modules/Linker/GNU-C.cmake D$:/CMake/share/cmake-4.4/Modules/Linker/GNU-CXX.cmake D$:/CMake/share/cmake-4.4/Modules/Linker/GNU.cmake D$:/CMake/share/cmake-4.4/Modules/Platform/Linker/GNU.cmake D$:/CMake/share/cmake-4.4/Modules/Platform/Linker/Windows-GNU-C.cmake D$:/CMake/share/cmake-4.4/Modules/Platform/Linker/Windows-GNU-CXX.cmake D$:/CMake/share/cmake-4.4/Modules/Platform/Linker/Windows-GNU.cmake D$:/CMake/share/cmake-4.4/Modules/Platform/Windows-GNU-C-ABI.cmake D$:/CMake/share/cmake-4.4/Modules/Platform/Windows-GNU-C.cmake D$:/CMake/share/cmake-4.4/Modules/Platform/Windows-GNU-CXX-ABI.cmake D$:/CMake/share/cmake-4.4/Modules/Platform/Windows-GNU-CXX.cmake D$:/CMake/share/cmake-4.4/Modules/Platform/Windows-GNU.cmake D$:/CMake/share/cmake-4.4/Modules/Platform/Windows-Initialize.cmake D$:/CMake/share/cmake-4.4/Modules/Platform/Windows-windres.cmake D$:/CMake/share/cmake-4.4/Modules/Platform/Windows.cmake D$:/CMake/share/cmake-4.4/Modules/Platform/WindowsPaths.cmake D$:/CMake/share/cmake-4.4/Modules/WriteBasicConfigVersionFile.cmake D$:/CMake/share/cmake-4.4/Templates/CPackConfig.cmake.in D$:/PixelGame/CMakeLists.txt _deps/nlohmann_json-src/CMakeLists.txt _deps/nlohmann_json-src/cmake/config.cmake.in _deps/nlohmann_json-src/cmake/nlohmann_jsonConfigVersion.cmake.in _deps/nlohmann_json-src/cmake/pkg-config.pc.in _deps/raylib-src/CMakeLists.txt _deps/raylib-src/CMakeOptions.txt _deps/raylib-src/cmake/AddIfFlagCompiles.cmake _deps/raylib-src/cmake/CompileDefinitions.cmake _deps/raylib-src/cmake/CompilerFlags.cmake _deps/raylib-src/cmake/EnumOption.cmake _deps/raylib-src/cmake/GlfwImport.cmake _deps/raylib-src/cmake/InstallConfigurations.cmake _deps/raylib-src/cmake/JoinPaths.cmake _deps/raylib-src/cmake/LibraryConfigurations.cmake _deps/raylib-src/cmake/LibraryPathToLinkerFlags.cmake _deps/raylib-src/cmake/PackConfigurations.cmake _deps/raylib-src/cmake/ParseConfigHeader.cmake _deps/raylib-src/cmake/PopulateConfigVariablesLocally.cmake _deps/raylib-src/cmake/Uninstall.cmake _deps/raylib-src/cmake/raylib-config-version.cmake _deps/raylib-src/raylib.pc.in _deps/raylib-src/src/CMakeLists.txt _deps/raylib-src/src/external/glfw/CMakeLists.txt _deps/raylib-src/src/external/glfw/CMake/glfw3.pc.in _deps/raylib-src/src/external/glfw/CMake/glfw3Config.cmake.in _deps/raylib-src/src/external/glfw/src/CMakeLists.txt: phony
+
+
+#############################################
+# Clean all the built files.
+
+build clean: CLEAN
+
+
+#############################################
+# Print all primary targets available.
+
+build help: HELP
+
+
+#############################################
+# Make the all target the default.
+
+default all
+
+# Install script for directory: D:/PixelGame
+
+# Set the install prefix
+if(NOT DEFINED CMAKE_INSTALL_PREFIX)
+  set(CMAKE_INSTALL_PREFIX "C:/Program Files (x86)/PixelGame")
+endif()
+string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
+
+# Set the install configuration name.
+if(NOT DEFINED CMAKE_INSTALL_CONFIG_NAME)
+  if(BUILD_TYPE)
+    string(REGEX REPLACE "^[^A-Za-z0-9_]+" ""
+           CMAKE_INSTALL_CONFIG_NAME "${BUILD_TYPE}")
+  else()
+    set(CMAKE_INSTALL_CONFIG_NAME "Debug")
+  endif()
+  message(STATUS "Install configuration: \"${CMAKE_INSTALL_CONFIG_NAME}\"")
+endif()
+
+# Set the component getting installed.
+if(NOT CMAKE_INSTALL_COMPONENT)
+  if(COMPONENT)
+    message(STATUS "Install component: \"${COMPONENT}\"")
+    set(CMAKE_INSTALL_COMPONENT "${COMPONENT}")
+  else()
+    set(CMAKE_INSTALL_COMPONENT)
+  endif()
+endif()
+
+# Is this installation the result of a crosscompile?
+if(NOT DEFINED CMAKE_CROSSCOMPILING)
+  set(CMAKE_CROSSCOMPILING "FALSE")
+endif()
+
+# Set path to fallback-tool for dependency-resolution.
+if(NOT DEFINED CMAKE_OBJDUMP)
+  set(CMAKE_OBJDUMP "D:/msys64/mingw64/bin/objdump.exe")
+endif()
+
+if(NOT CMAKE_INSTALL_LOCAL_ONLY)
+  # Include the install script for the subdirectory.
+  include("D:/PixelGame/build/_deps/nlohmann_json-build/cmake_install.cmake")
+endif()
+
+if(NOT CMAKE_INSTALL_LOCAL_ONLY)
+  # Include the install script for the subdirectory.
+  include("D:/PixelGame/build/_deps/raylib-build/cmake_install.cmake")
+endif()
+
+string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
+       "${CMAKE_INSTALL_MANIFEST_FILES}")
+if(CMAKE_INSTALL_LOCAL_ONLY)
+  file(WRITE "D:/PixelGame/build/install_local_manifest.txt"
+     "${CMAKE_INSTALL_MANIFEST_CONTENT}")
+endif()
+if(CMAKE_INSTALL_COMPONENT)
+  if(CMAKE_INSTALL_COMPONENT MATCHES "^[a-zA-Z0-9_.+-]+$")
+    set(CMAKE_INSTALL_MANIFEST "install_manifest_${CMAKE_INSTALL_COMPONENT}.txt")
+  else()
+    string(MD5 CMAKE_INST_COMP_HASH "${CMAKE_INSTALL_COMPONENT}")
+    set(CMAKE_INSTALL_MANIFEST "install_manifest_${CMAKE_INST_COMP_HASH}.txt")
+    unset(CMAKE_INST_COMP_HASH)
+  endif()
+else()
+  set(CMAKE_INSTALL_MANIFEST "install_manifest.txt")
+endif()
+
+if(NOT CMAKE_INSTALL_LOCAL_ONLY)
+  file(WRITE "D:/PixelGame/build/${CMAKE_INSTALL_MANIFEST}"
+     "${CMAKE_INSTALL_MANIFEST_CONTENT}")
+endif()
+
+# This is the CMakeCache file.
+# For build in directory: d:/PixelGame/build
+# It was generated by CMake: D:/CMake/bin/cmake.exe
+# You can edit this file to change values found and used by cmake.
+# If you do not want to change any of the values, simply exit the editor.
+# If you do want to change a value, simply edit, save, and exit the editor.
+# The syntax for the file is as follows:
+# KEY:TYPE=VALUE
+# KEY is the name of a variable in the cache.
+# TYPE is a hint to GUIs for the type of VALUE, DO NOT EDIT TYPE!.
+# VALUE is the current value for the KEY.
+
+########################
+# EXTERNAL cache entries
+########################
+
+//Build the examples.
+BUILD_EXAMPLES:BOOL=OFF
+
+BUILD_GAMES:BOOL=OFF
+
+//Build shared libraries
+BUILD_SHARED_LIBS:BOOL=OFF
+
+//Path to a program.
+CMAKE_ADDR2LINE:FILEPATH=D:/msys64/mingw64/bin/addr2line.exe
+
+//Path to a program.
+CMAKE_AR:FILEPATH=D:/msys64/mingw64/bin/ar.exe
+
+//Build type for single-configuration generators (Makefile Generators,
+// Ninja, etc.). Typical values: Debug, Release, RelWithDebInfo,
+// MinSizeRel; custom build types may also be defined.
+CMAKE_BUILD_TYPE:STRING=Debug
+
+//Full path to the compiler used for language <LANG>. Set by CMake
+// during compiler detection on the first configure; users may
+// override on the command line to select a specific toolchain.
+CMAKE_CXX_COMPILER:FILEPATH=D:/msys64/mingw64/bin/g++.exe
+
+//A wrapper around 'ar' adding the appropriate '--plugin' option
+// for the GCC compiler
+CMAKE_CXX_COMPILER_AR:FILEPATH=D:/msys64/mingw64/bin/gcc-ar.exe
+
+//A wrapper around 'ranlib' adding the appropriate '--plugin' option
+// for the GCC compiler
+CMAKE_CXX_COMPILER_RANLIB:FILEPATH=D:/msys64/mingw64/bin/gcc-ranlib.exe
+
+//Flags used by the CXX compiler during all build types.
+CMAKE_CXX_FLAGS:STRING=
+
+//Flags used by the CXX compiler during DEBUG builds.
+CMAKE_CXX_FLAGS_DEBUG:STRING=-g
+
+//Flags used by the CXX compiler during MINSIZEREL builds.
+CMAKE_CXX_FLAGS_MINSIZEREL:STRING=-Os -DNDEBUG
+
+//Flags used by the CXX compiler during RELEASE builds.
+CMAKE_CXX_FLAGS_RELEASE:STRING=-O3 -DNDEBUG
+
+//Flags used by the CXX compiler during RELWITHDEBINFO builds.
+CMAKE_CXX_FLAGS_RELWITHDEBINFO:STRING=-O2 -g -DNDEBUG
+
+//Libraries linked by default with all C++ applications.
+CMAKE_CXX_STANDARD_LIBRARIES:STRING=-lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+
+//Full path to the compiler used for language <LANG>. Set by CMake
+// during compiler detection on the first configure; users may
+// override on the command line to select a specific toolchain.
+CMAKE_C_COMPILER:FILEPATH=D:/msys64/mingw64/bin/gcc.exe
+
+//A wrapper around 'ar' adding the appropriate '--plugin' option
+// for the GCC compiler
+CMAKE_C_COMPILER_AR:FILEPATH=D:/msys64/mingw64/bin/gcc-ar.exe
+
+//A wrapper around 'ranlib' adding the appropriate '--plugin' option
+// for the GCC compiler
+CMAKE_C_COMPILER_RANLIB:FILEPATH=D:/msys64/mingw64/bin/gcc-ranlib.exe
+
+//Flags used by the C compiler during all build types.
+CMAKE_C_FLAGS:STRING=
+
+//Flags used by the C compiler during DEBUG builds.
+CMAKE_C_FLAGS_DEBUG:STRING=-g
+
+//Flags used by the C compiler during MINSIZEREL builds.
+CMAKE_C_FLAGS_MINSIZEREL:STRING=-Os -DNDEBUG
+
+//Flags used by the C compiler during RELEASE builds.
+CMAKE_C_FLAGS_RELEASE:STRING=-O3 -DNDEBUG
+
+//Flags used by the C compiler during RELWITHDEBINFO builds.
+CMAKE_C_FLAGS_RELWITHDEBINFO:STRING=-O2 -g -DNDEBUG
+
+//Libraries linked by default with all C applications.
+CMAKE_C_STANDARD_LIBRARIES:STRING=-lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+
+//Path to a program.
+CMAKE_DLLTOOL:FILEPATH=D:/msys64/mingw64/bin/dlltool.exe
+
+//Flags used by the linker during all build types.
+CMAKE_EXE_LINKER_FLAGS:STRING=
+
+//Flags used by the linker during DEBUG builds.
+CMAKE_EXE_LINKER_FLAGS_DEBUG:STRING=
+
+//Flags used by the linker during MINSIZEREL builds.
+CMAKE_EXE_LINKER_FLAGS_MINSIZEREL:STRING=
+
+//Flags used by the linker during RELEASE builds.
+CMAKE_EXE_LINKER_FLAGS_RELEASE:STRING=
+
+//Flags used by the linker during RELWITHDEBINFO builds.
+CMAKE_EXE_LINKER_FLAGS_RELWITHDEBINFO:STRING=
+
+//Enable/Disable output of build database during the build.
+CMAKE_EXPORT_BUILD_DATABASE:BOOL=
+
+//Enable output of a compile_commands.json file listing the exact
+// compiler invocation for each translation unit. Implemented by
+// the Makefile and Ninja generators; ignored elsewhere.
+CMAKE_EXPORT_COMPILE_COMMANDS:BOOL=TRUE
+
+//Value Computed by CMake.
+CMAKE_FIND_PACKAGE_REDIRECTS_DIR:STATIC=D:/PixelGame/build/CMakeFiles/pkgRedirects
+
+//Convert GNU import libraries to MS format (requires Visual Studio)
+CMAKE_GNUtoMS:BOOL=OFF
+
+//User executables (bin)
+CMAKE_INSTALL_BINDIR:PATH=bin
+
+//Read-only architecture-independent data (DATAROOTDIR)
+CMAKE_INSTALL_DATADIR:PATH=
+
+//Read-only architecture-independent data root (share)
+CMAKE_INSTALL_DATAROOTDIR:PATH=share
+
+//Documentation root (DATAROOTDIR/doc/PROJECT_NAME)
+CMAKE_INSTALL_DOCDIR:PATH=
+
+//C header files (include)
+CMAKE_INSTALL_INCLUDEDIR:PATH=include
+
+//Info documentation (DATAROOTDIR/info)
+CMAKE_INSTALL_INFODIR:PATH=
+
+//Object code libraries (lib)
+CMAKE_INSTALL_LIBDIR:PATH=lib
+
+//Program executables (libexec)
+CMAKE_INSTALL_LIBEXECDIR:PATH=libexec
+
+//Locale-dependent data (DATAROOTDIR/locale)
+CMAKE_INSTALL_LOCALEDIR:PATH=
+
+//Modifiable single-machine data (var)
+CMAKE_INSTALL_LOCALSTATEDIR:PATH=var
+
+//Man documentation (DATAROOTDIR/man)
+CMAKE_INSTALL_MANDIR:PATH=
+
+//C header files for non-gcc (/usr/include)
+CMAKE_INSTALL_OLDINCLUDEDIR:PATH=/usr/include
+
+//Install path prefix, prepended onto install directories.
+CMAKE_INSTALL_PREFIX:PATH=C:/Program Files (x86)/PixelGame
+
+//Run-time variable data (LOCALSTATEDIR/run)
+CMAKE_INSTALL_RUNSTATEDIR:PATH=
+
+//System admin executables (sbin)
+CMAKE_INSTALL_SBINDIR:PATH=sbin
+
+//Modifiable architecture-independent data (com)
+CMAKE_INSTALL_SHAREDSTATEDIR:PATH=com
+
+//Read-only single-machine data (etc)
+CMAKE_INSTALL_SYSCONFDIR:PATH=etc
+
+//Path to a program.
+CMAKE_LINKER:FILEPATH=D:/msys64/mingw64/bin/ld.exe
+
+//Program used to build from build.ninja files.
+CMAKE_MAKE_PROGRAM:FILEPATH=D:/PixelGame/build/_validation-tools/ninja/ninja.exe
+
+//Flags used by the linker during the creation of modules during
+// all build types.
+CMAKE_MODULE_LINKER_FLAGS:STRING=
+
+//Flags used by the linker during the creation of modules during
+// DEBUG builds.
+CMAKE_MODULE_LINKER_FLAGS_DEBUG:STRING=
+
+//Flags used by the linker during the creation of modules during
+// MINSIZEREL builds.
+CMAKE_MODULE_LINKER_FLAGS_MINSIZEREL:STRING=
+
+//Flags used by the linker during the creation of modules during
+// RELEASE builds.
+CMAKE_MODULE_LINKER_FLAGS_RELEASE:STRING=
+
+//Flags used by the linker during the creation of modules during
+// RELWITHDEBINFO builds.
+CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO:STRING=
+
+//Path to a program.
+CMAKE_NM:FILEPATH=D:/msys64/mingw64/bin/nm.exe
+
+//Path to a program.
+CMAKE_OBJCOPY:FILEPATH=D:/msys64/mingw64/bin/objcopy.exe
+
+//Path to a program.
+CMAKE_OBJDUMP:FILEPATH=D:/msys64/mingw64/bin/objdump.exe
+
+//Value Computed by CMake
+CMAKE_PROJECT_COMPAT_VERSION:STATIC=
+
+//Value Computed by CMake
+CMAKE_PROJECT_DESCRIPTION:STATIC=
+
+//Value Computed by CMake
+CMAKE_PROJECT_HOMEPAGE_URL:STATIC=
+
+//Value Computed by CMake
+CMAKE_PROJECT_NAME:STATIC=PixelGame
+
+//Value Computed by CMake
+CMAKE_PROJECT_SPDX_LICENSE:STATIC=
+
+//Value Computed by CMake
+CMAKE_PROJECT_VERSION:STATIC=3.11.3
+
+//Value Computed by CMake
+CMAKE_PROJECT_VERSION_MAJOR:STATIC=3
+
+//Value Computed by CMake
+CMAKE_PROJECT_VERSION_MINOR:STATIC=11
+
+//Value Computed by CMake
+CMAKE_PROJECT_VERSION_PATCH:STATIC=3
+
+//Value Computed by CMake
+CMAKE_PROJECT_VERSION_TWEAK:STATIC=
+
+//Path to a program.
+CMAKE_RANLIB:FILEPATH=D:/msys64/mingw64/bin/ranlib.exe
+
+//RC compiler
+CMAKE_RC_COMPILER:FILEPATH=D:/msys64/mingw64/bin/windres.exe
+
+//Flags for Windows Resource Compiler during all build types.
+CMAKE_RC_FLAGS:STRING=
+
+//Flags for Windows Resource Compiler during DEBUG builds.
+CMAKE_RC_FLAGS_DEBUG:STRING=
+
+//Flags for Windows Resource Compiler during MINSIZEREL builds.
+CMAKE_RC_FLAGS_MINSIZEREL:STRING=
+
+//Flags for Windows Resource Compiler during RELEASE builds.
+CMAKE_RC_FLAGS_RELEASE:STRING=
+
+//Flags for Windows Resource Compiler during RELWITHDEBINFO builds.
+CMAKE_RC_FLAGS_RELWITHDEBINFO:STRING=
+
+//Path to a program.
+CMAKE_READELF:FILEPATH=D:/msys64/mingw64/bin/readelf.exe
+
+//Flags used by the linker during the creation of shared libraries
+// during all build types.
+CMAKE_SHARED_LINKER_FLAGS:STRING=
+
+//Flags used by the linker during the creation of shared libraries
+// during DEBUG builds.
+CMAKE_SHARED_LINKER_FLAGS_DEBUG:STRING=
+
+//Flags used by the linker during the creation of shared libraries
+// during MINSIZEREL builds.
+CMAKE_SHARED_LINKER_FLAGS_MINSIZEREL:STRING=
+
+//Flags used by the linker during the creation of shared libraries
+// during RELEASE builds.
+CMAKE_SHARED_LINKER_FLAGS_RELEASE:STRING=
+
+//Flags used by the linker during the creation of shared libraries
+// during RELWITHDEBINFO builds.
+CMAKE_SHARED_LINKER_FLAGS_RELWITHDEBINFO:STRING=
+
+//If set, runtime paths are not added when installing shared libraries,
+// but are added when building.
+CMAKE_SKIP_INSTALL_RPATH:BOOL=NO
+
+//If set, runtime paths are not added when using shared libraries.
+CMAKE_SKIP_RPATH:BOOL=NO
+
+//Flags used by the archiver during the creation of static libraries
+// during all build types.
+CMAKE_STATIC_LINKER_FLAGS:STRING=
+
+//Flags used by the archiver during the creation of static libraries
+// during DEBUG builds.
+CMAKE_STATIC_LINKER_FLAGS_DEBUG:STRING=
+
+//Flags used by the archiver during the creation of static libraries
+// during MINSIZEREL builds.
+CMAKE_STATIC_LINKER_FLAGS_MINSIZEREL:STRING=
+
+//Flags used by the archiver during the creation of static libraries
+// during RELEASE builds.
+CMAKE_STATIC_LINKER_FLAGS_RELEASE:STRING=
+
+//Flags used by the archiver during the creation of static libraries
+// during RELWITHDEBINFO builds.
+CMAKE_STATIC_LINKER_FLAGS_RELWITHDEBINFO:STRING=
+
+//Path to a program.
+CMAKE_STRIP:FILEPATH=D:/msys64/mingw64/bin/strip.exe
+
+//Path to a program.
+CMAKE_TAPI:FILEPATH=CMAKE_TAPI-NOTFOUND
+
+//If this value is on, makefiles will be generated without the
+// .SILENT directive, and all commands will be echoed to the console
+// during the make.  This is useful for debugging only. With Visual
+// Studio IDE projects all commands are done without /nologo.
+CMAKE_VERBOSE_MAKEFILE:BOOL=FALSE
+
+//Enable to build 7-Zip source packages
+CPACK_SOURCE_7Z:BOOL=ON
+
+//Enable to build ZIP source packages
+CPACK_SOURCE_ZIP:BOOL=ON
+
+//Show options for customizing your Raylib library build.
+CUSTOMIZE_BUILD:BOOL=OFF
+
+//Enable AddressSanitizer (ASAN) for debugging (degrades performance)
+ENABLE_ASAN:BOOL=OFF
+
+//Enable MemorySanitizer (MSan) for debugging (not recommended
+// to run with ASAN)
+ENABLE_MSAN:BOOL=OFF
+
+//Enable UndefinedBehaviorSanitizer (UBSan) for debugging
+ENABLE_UBSAN:BOOL=OFF
+
+//Directory under which to collect all populated content
+FETCHCONTENT_BASE_DIR:PATH=D:/PixelGame/build/_deps
+
+//Disables all attempts to download or update content and assumes
+// source dirs already exist
+FETCHCONTENT_FULLY_DISCONNECTED:BOOL=OFF
+
+//Enables QUIET option for all content population
+FETCHCONTENT_QUIET:BOOL=ON
+
+//When not empty, overrides where to find pre-populated content
+// for nlohmann_json
+FETCHCONTENT_SOURCE_DIR_NLOHMANN_JSON:PATH=
+
+//When not empty, overrides where to find pre-populated content
+// for raylib
+FETCHCONTENT_SOURCE_DIR_RAYLIB:PATH=
+
+//Enables UPDATE_DISCONNECTED behavior for all content population
+FETCHCONTENT_UPDATES_DISCONNECTED:BOOL=OFF
+
+//Enables UPDATE_DISCONNECTED behavior just for population of nlohmann_json
+FETCHCONTENT_UPDATES_DISCONNECTED_NLOHMANN_JSON:BOOL=OFF
+
+//Enables UPDATE_DISCONNECTED behavior just for population of raylib
+FETCHCONTENT_UPDATES_DISCONNECTED_RAYLIB:BOOL=OFF
+
+//Value Computed by CMake
+GLFW_BINARY_DIR:STATIC=D:/PixelGame/build/_deps/raylib-build/raylib/external/glfw
+
+//Build the GLFW documentation
+GLFW_BUILD_DOCS:BOOL=OFF
+
+//Build the GLFW example programs
+GLFW_BUILD_EXAMPLES:BOOL=OFF
+
+//Build the GLFW test programs
+GLFW_BUILD_TESTS:BOOL=OFF
+
+//Build support for Win32
+GLFW_BUILD_WIN32:BOOL=ON
+
+//Generate installation target
+GLFW_INSTALL:BOOL=OFF
+
+//Value Computed by CMake
+GLFW_IS_TOP_LEVEL:STATIC=OFF
+
+GLFW_LIBRARY_TYPE:STRING=OBJECT
+
+//Value Computed by CMake
+GLFW_SOURCE_DIR:STATIC=D:/PixelGame/build/_deps/raylib-src/src/external/glfw
+
+//Force use of high-performance GPU on hybrid systems
+GLFW_USE_HYBRID_HPG:BOOL=OFF
+
+//Include everything disabled by default (for CI usage
+INCLUDE_EVERYTHING:BOOL=OFF
+
+//Build the unit tests when BUILD_TESTING is enabled.
+JSON_BuildTests:BOOL=OFF
+
+//Enable CI build targets.
+JSON_CI:BOOL=OFF
+
+//Use extended diagnostic messages.
+JSON_Diagnostics:BOOL=OFF
+
+//Disable default integer enum serialization.
+JSON_DisableEnumSerialization:BOOL=OFF
+
+//Place use-defined string literals in the global namespace.
+JSON_GlobalUDLs:BOOL=ON
+
+//Enable implicit conversions.
+JSON_ImplicitConversions:BOOL=ON
+
+//Install CMake targets during install step.
+JSON_Install:BOOL=OFF
+
+//Enable legacy discarded value comparison.
+JSON_LegacyDiscardedValueComparison:BOOL=OFF
+
+//Use non-amalgamated version of the library.
+JSON_MultipleHeaders:BOOL=ON
+
+//Include as system headers (skip for clang-tidy).
+JSON_SystemInclude:BOOL=OFF
+
+//Force a specific OpenGL Version?
+OPENGL_VERSION:STRING=OFF
+
+//OpenGL library for win32
+OPENGL_gl_LIBRARY:STRING=opengl32
+
+//GLU library for win32
+OPENGL_glu_LIBRARY:STRING=glu32
+
+//Platform to build for.
+PLATFORM:STRING=Desktop
+
+//Value Computed by CMake
+PixelGame_BINARY_DIR:STATIC=D:/PixelGame/build
+
+//Value Computed by CMake
+PixelGame_IS_TOP_LEVEL:STATIC=ON
+
+//Value Computed by CMake
+PixelGame_SOURCE_DIR:STATIC=D:/PixelGame
+
+//Link raylib against system GLFW instead of embedded one
+USE_EXTERNAL_GLFW:STRING=OFF
+
+//Compile static library as position-independent code
+WITH_PIC:BOOL=OFF
+
+//Value Computed by CMake
+nlohmann_json_BINARY_DIR:STATIC=D:/PixelGame/build/_deps/nlohmann_json-build
+
+//Value Computed by CMake
+nlohmann_json_IS_TOP_LEVEL:STATIC=OFF
+
+//Value Computed by CMake
+nlohmann_json_SOURCE_DIR:STATIC=D:/PixelGame/build/_deps/nlohmann_json-src
+
+//Value Computed by CMake
+raylib_BINARY_DIR:STATIC=D:/PixelGame/build/_deps/raylib-build/raylib
+
+//Value Computed by CMake
+raylib_IS_TOP_LEVEL:STATIC=OFF
+
+//Dependencies for the target
+raylib_LIB_DEPENDS:STATIC=general;opengl32;glu32;winmm;glfw;
+
+//Value Computed by CMake
+raylib_SOURCE_DIR:STATIC=D:/PixelGame/build/_deps/raylib-src/src
+
+
+########################
+# INTERNAL cache entries
+########################
+
+//ADVANCED property for variable: CMAKE_ADDR2LINE
+CMAKE_ADDR2LINE-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_AR
+CMAKE_AR-ADVANCED:INTERNAL=1
+//This is the directory where this CMakeCache.txt was created
+CMAKE_CACHEFILE_DIR:INTERNAL=d:/PixelGame/build
+//Major version of cmake used to create the current loaded cache
+CMAKE_CACHE_MAJOR_VERSION:INTERNAL=4
+//Minor version of cmake used to create the current loaded cache
+CMAKE_CACHE_MINOR_VERSION:INTERNAL=4
+//Patch version of cmake used to create the current loaded cache
+CMAKE_CACHE_PATCH_VERSION:INTERNAL=4
+//Path to CMake executable.
+CMAKE_COMMAND:INTERNAL=D:/CMake/bin/cmake.exe
+//Path to cpack program executable.
+CMAKE_CPACK_COMMAND:INTERNAL=D:/CMake/bin/cpack.exe
+//Path to ctest program executable.
+CMAKE_CTEST_COMMAND:INTERNAL=D:/CMake/bin/ctest.exe
+//ADVANCED property for variable: CMAKE_CXX_COMPILER
+CMAKE_CXX_COMPILER-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_CXX_COMPILER_AR
+CMAKE_CXX_COMPILER_AR-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_CXX_COMPILER_RANLIB
+CMAKE_CXX_COMPILER_RANLIB-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_CXX_FLAGS
+CMAKE_CXX_FLAGS-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_CXX_FLAGS_DEBUG
+CMAKE_CXX_FLAGS_DEBUG-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_CXX_FLAGS_MINSIZEREL
+CMAKE_CXX_FLAGS_MINSIZEREL-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_CXX_FLAGS_RELEASE
+CMAKE_CXX_FLAGS_RELEASE-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_CXX_FLAGS_RELWITHDEBINFO
+CMAKE_CXX_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_CXX_STANDARD_LIBRARIES
+CMAKE_CXX_STANDARD_LIBRARIES-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_C_COMPILER
+CMAKE_C_COMPILER-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_C_COMPILER_AR
+CMAKE_C_COMPILER_AR-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_C_COMPILER_RANLIB
+CMAKE_C_COMPILER_RANLIB-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_C_FLAGS
+CMAKE_C_FLAGS-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_C_FLAGS_DEBUG
+CMAKE_C_FLAGS_DEBUG-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_C_FLAGS_MINSIZEREL
+CMAKE_C_FLAGS_MINSIZEREL-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_C_FLAGS_RELEASE
+CMAKE_C_FLAGS_RELEASE-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_C_FLAGS_RELWITHDEBINFO
+CMAKE_C_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_C_STANDARD_LIBRARIES
+CMAKE_C_STANDARD_LIBRARIES-ADVANCED:INTERNAL=1
+//Set initial state for CMake diagnostics; used to persist state
+// set by command-line options across invocations.
+CMAKE_DIAGNOSTIC_INIT:INTERNAL=CMD_AUTHOR=WARN;CMD_DEPRECATED=WARN;CMD_EXPERIMENTAL=WARN;CMD_INSTALL_ABSOLUTE_DESTINATION=IGNORE;CMD_POLICY=WARN;CMD_UNINITIALIZED=IGNORE;CMD_UNUSED_CLI=IGNORE
+//ADVANCED property for variable: CMAKE_DLLTOOL
+CMAKE_DLLTOOL-ADVANCED:INTERNAL=1
+//Path to cache edit program executable.
+CMAKE_EDIT_COMMAND:INTERNAL=D:/CMake/bin/cmake-gui.exe
+//Deprecated.  Use -W[no-]error=deprecated instead.
+CMAKE_ERROR_DEPRECATED:INTERNAL=OFF
+//Executable file format
+CMAKE_EXECUTABLE_FORMAT:INTERNAL=Unknown
+//ADVANCED property for variable: CMAKE_EXE_LINKER_FLAGS
+CMAKE_EXE_LINKER_FLAGS-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_EXE_LINKER_FLAGS_DEBUG
+CMAKE_EXE_LINKER_FLAGS_DEBUG-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_EXE_LINKER_FLAGS_MINSIZEREL
+CMAKE_EXE_LINKER_FLAGS_MINSIZEREL-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_EXE_LINKER_FLAGS_RELEASE
+CMAKE_EXE_LINKER_FLAGS_RELEASE-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_EXE_LINKER_FLAGS_RELWITHDEBINFO
+CMAKE_EXE_LINKER_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_EXPORT_BUILD_DATABASE
+CMAKE_EXPORT_BUILD_DATABASE-ADVANCED:INTERNAL=1
+//Name of external makefile project generator.
+CMAKE_EXTRA_GENERATOR:INTERNAL=
+//Name of generator.
+CMAKE_GENERATOR:INTERNAL=Ninja
+//Generator instance identifier.
+CMAKE_GENERATOR_INSTANCE:INTERNAL=
+//Name of generator platform.
+CMAKE_GENERATOR_PLATFORM:INTERNAL=
+//Name of generator toolset.
+CMAKE_GENERATOR_TOOLSET:INTERNAL=
+//Test CMAKE_HAVE_LIBC_PTHREAD
+CMAKE_HAVE_LIBC_PTHREAD:INTERNAL=1
+//Source directory with the top level CMakeLists.txt file for this
+// project
+CMAKE_HOME_DIRECTORY:INTERNAL=D:/PixelGame
+//ADVANCED property for variable: CMAKE_INSTALL_BINDIR
+CMAKE_INSTALL_BINDIR-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_INSTALL_DATADIR
+CMAKE_INSTALL_DATADIR-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_INSTALL_DATAROOTDIR
+CMAKE_INSTALL_DATAROOTDIR-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_INSTALL_DOCDIR
+CMAKE_INSTALL_DOCDIR-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_INSTALL_INCLUDEDIR
+CMAKE_INSTALL_INCLUDEDIR-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_INSTALL_INFODIR
+CMAKE_INSTALL_INFODIR-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_INSTALL_LIBDIR
+CMAKE_INSTALL_LIBDIR-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_INSTALL_LIBEXECDIR
+CMAKE_INSTALL_LIBEXECDIR-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_INSTALL_LOCALEDIR
+CMAKE_INSTALL_LOCALEDIR-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_INSTALL_LOCALSTATEDIR
+CMAKE_INSTALL_LOCALSTATEDIR-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_INSTALL_MANDIR
+CMAKE_INSTALL_MANDIR-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_INSTALL_OLDINCLUDEDIR
+CMAKE_INSTALL_OLDINCLUDEDIR-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_INSTALL_RUNSTATEDIR
+CMAKE_INSTALL_RUNSTATEDIR-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_INSTALL_SBINDIR
+CMAKE_INSTALL_SBINDIR-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_INSTALL_SHAREDSTATEDIR
+CMAKE_INSTALL_SHAREDSTATEDIR-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_INSTALL_SYSCONFDIR
+CMAKE_INSTALL_SYSCONFDIR-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_LINKER
+CMAKE_LINKER-ADVANCED:INTERNAL=1
+//Name of CMakeLists files to read
+CMAKE_LIST_FILE_NAME:INTERNAL=CMakeLists.txt
+//ADVANCED property for variable: CMAKE_MAKE_PROGRAM
+CMAKE_MAKE_PROGRAM-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_MODULE_LINKER_FLAGS
+CMAKE_MODULE_LINKER_FLAGS-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_MODULE_LINKER_FLAGS_DEBUG
+CMAKE_MODULE_LINKER_FLAGS_DEBUG-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_MODULE_LINKER_FLAGS_MINSIZEREL
+CMAKE_MODULE_LINKER_FLAGS_MINSIZEREL-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_MODULE_LINKER_FLAGS_RELEASE
+CMAKE_MODULE_LINKER_FLAGS_RELEASE-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO
+CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_NM
+CMAKE_NM-ADVANCED:INTERNAL=1
+//number of local generators
+CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=6
+//ADVANCED property for variable: CMAKE_OBJCOPY
+CMAKE_OBJCOPY-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_OBJDUMP
+CMAKE_OBJDUMP-ADVANCED:INTERNAL=1
+//Platform information initialized
+CMAKE_PLATFORM_INFO_INITIALIZED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_RANLIB
+CMAKE_RANLIB-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_RC_COMPILER
+CMAKE_RC_COMPILER-ADVANCED:INTERNAL=1
+CMAKE_RC_COMPILER_WORKS:INTERNAL=1
+//ADVANCED property for variable: CMAKE_RC_FLAGS
+CMAKE_RC_FLAGS-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_RC_FLAGS_DEBUG
+CMAKE_RC_FLAGS_DEBUG-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_RC_FLAGS_MINSIZEREL
+CMAKE_RC_FLAGS_MINSIZEREL-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_RC_FLAGS_RELEASE
+CMAKE_RC_FLAGS_RELEASE-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_RC_FLAGS_RELWITHDEBINFO
+CMAKE_RC_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_READELF
+CMAKE_READELF-ADVANCED:INTERNAL=1
+//Path to CMake installation.
+CMAKE_ROOT:INTERNAL=D:/CMake/share/cmake-4.4
+//ADVANCED property for variable: CMAKE_SHARED_LINKER_FLAGS
+CMAKE_SHARED_LINKER_FLAGS-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_SHARED_LINKER_FLAGS_DEBUG
+CMAKE_SHARED_LINKER_FLAGS_DEBUG-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_SHARED_LINKER_FLAGS_MINSIZEREL
+CMAKE_SHARED_LINKER_FLAGS_MINSIZEREL-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_SHARED_LINKER_FLAGS_RELEASE
+CMAKE_SHARED_LINKER_FLAGS_RELEASE-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_SHARED_LINKER_FLAGS_RELWITHDEBINFO
+CMAKE_SHARED_LINKER_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_SKIP_INSTALL_RPATH
+CMAKE_SKIP_INSTALL_RPATH-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_SKIP_RPATH
+CMAKE_SKIP_RPATH-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_STATIC_LINKER_FLAGS
+CMAKE_STATIC_LINKER_FLAGS-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_STATIC_LINKER_FLAGS_DEBUG
+CMAKE_STATIC_LINKER_FLAGS_DEBUG-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_STATIC_LINKER_FLAGS_MINSIZEREL
+CMAKE_STATIC_LINKER_FLAGS_MINSIZEREL-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_STATIC_LINKER_FLAGS_RELEASE
+CMAKE_STATIC_LINKER_FLAGS_RELEASE-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_STATIC_LINKER_FLAGS_RELWITHDEBINFO
+CMAKE_STATIC_LINKER_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_STRIP
+CMAKE_STRIP-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_TAPI
+CMAKE_TAPI-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CMAKE_VERBOSE_MAKEFILE
+CMAKE_VERBOSE_MAKEFILE-ADVANCED:INTERNAL=1
+//Deprecated.  Use -W[no-]deprecated instead.
+CMAKE_WARN_DEPRECATED:INTERNAL=ON
+//Test COMPILER_HAS_THOSE_TOGGLES
+COMPILER_HAS_THOSE_TOGGLES:INTERNAL=1
+//ADVANCED property for variable: CPACK_SOURCE_7Z
+CPACK_SOURCE_7Z-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: CPACK_SOURCE_ZIP
+CPACK_SOURCE_ZIP-ADVANCED:INTERNAL=1
+//Have include dinput.h
+DINPUT_H_FOUND:INTERNAL=1
+//Details about finding Threads
+FIND_PACKAGE_MESSAGE_DETAILS_Threads:INTERNAL=[TRUE][v()]
+//Build support for Wayland
+GLFW_BUILD_WAYLAND:INTERNAL=OFF
+//Build support for X11
+GLFW_BUILD_X11:INTERNAL=ON
+//GLFW pkg-config Libs.private
+GLFW_PKG_CONFIG_LIBS_PRIVATE:INTERNAL= -lgdi32
+//GLFW pkg-config Requires.private
+GLFW_PKG_CONFIG_REQUIRES_PRIVATE:INTERNAL=
+NLOHMANN_JSON_CONFIG_INSTALL_DIR:INTERNAL=share/cmake/nlohmann_json
+//Replace any OFF by default with ${OFF} to have it covered by
+// this option
+OFF:INTERNAL=OFF
+//STRINGS property for variable: OPENGL_VERSION
+OPENGL_VERSION-STRINGS:INTERNAL=OFF;4.3;3.3;2.1;1.1;ES 2.0;ES 3.0
+//ADVANCED property for variable: OPENGL_gl_LIBRARY
+OPENGL_gl_LIBRARY-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: OPENGL_glu_LIBRARY
+OPENGL_glu_LIBRARY-ADVANCED:INTERNAL=1
+//STRINGS property for variable: PLATFORM
+PLATFORM-STRINGS:INTERNAL=Desktop;Web;Android;Raspberry Pi;DRM;SDL
+SUPPORT_FILEFORMAT_BMP:INTERNAL=OFF
+SUPPORT_FILEFORMAT_JPG:INTERNAL=OFF
+SUPPORT_FILEFORMAT_PNG:INTERNAL=ON
+SUPPORT_MODULE_RTEXTURES:INTERNAL=ON
+//STRINGS property for variable: USE_EXTERNAL_GLFW
+USE_EXTERNAL_GLFW-STRINGS:INTERNAL=OFF;IF_POSSIBLE;ON
+//Have include xinput.h
+XINPUT_H_FOUND:INTERNAL=1
+//CMAKE_INSTALL_PREFIX during last run
+_GNUInstallDirs_LAST_CMAKE_INSTALL_PREFIX:INTERNAL=C:/Program Files (x86)/PixelGame
+
+
+[
+  {
+    "combatPower": 603,
+    "username": "Local Adventurer"
+  }
+]
+
+[
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\g++.exe -DGRAPHICS_API_OPENGL_33 -DPIXELGAME_ASSET_DIR=\\\"D:/PixelGame/assets\\\" -DPIXELGAME_DATA_DIR=\\\"D:/PixelGame/data\\\" -DPLATFORM_DESKTOP -ID:/PixelGame/src -ID:/PixelGame/build/_deps/raylib-src/src -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/nlohmann_json-src/include -g -std=c++17 -Wall -Wextra -Wpedantic -Wconversion -Wshadow -o CMakeFiles\\PixelGame.dir\\src\\main.cpp.obj -c D:\\PixelGame\\src\\main.cpp",
+  "file": "D:/PixelGame/src/main.cpp",
+  "output": "D:/PixelGame/build/CMakeFiles/PixelGame.dir/src/main.cpp.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\g++.exe -DGRAPHICS_API_OPENGL_33 -DPIXELGAME_ASSET_DIR=\\\"D:/PixelGame/assets\\\" -DPIXELGAME_DATA_DIR=\\\"D:/PixelGame/data\\\" -DPLATFORM_DESKTOP -ID:/PixelGame/src -ID:/PixelGame/build/_deps/raylib-src/src -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/nlohmann_json-src/include -g -std=c++17 -Wall -Wextra -Wpedantic -Wconversion -Wshadow -o CMakeFiles\\PixelGame.dir\\src\\core\\BackendClient.cpp.obj -c D:\\PixelGame\\src\\core\\BackendClient.cpp",
+  "file": "D:/PixelGame/src/core/BackendClient.cpp",
+  "output": "D:/PixelGame/build/CMakeFiles/PixelGame.dir/src/core/BackendClient.cpp.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\g++.exe -DGRAPHICS_API_OPENGL_33 -DPIXELGAME_ASSET_DIR=\\\"D:/PixelGame/assets\\\" -DPIXELGAME_DATA_DIR=\\\"D:/PixelGame/data\\\" -DPLATFORM_DESKTOP -ID:/PixelGame/src -ID:/PixelGame/build/_deps/raylib-src/src -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/nlohmann_json-src/include -g -std=c++17 -Wall -Wextra -Wpedantic -Wconversion -Wshadow -o CMakeFiles\\PixelGame.dir\\src\\core\\Game.cpp.obj -c D:\\PixelGame\\src\\core\\Game.cpp",
+  "file": "D:/PixelGame/src/core/Game.cpp",
+  "output": "D:/PixelGame/build/CMakeFiles/PixelGame.dir/src/core/Game.cpp.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\g++.exe -DGRAPHICS_API_OPENGL_33 -DPIXELGAME_ASSET_DIR=\\\"D:/PixelGame/assets\\\" -DPIXELGAME_DATA_DIR=\\\"D:/PixelGame/data\\\" -DPLATFORM_DESKTOP -ID:/PixelGame/src -ID:/PixelGame/build/_deps/raylib-src/src -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/nlohmann_json-src/include -g -std=c++17 -Wall -Wextra -Wpedantic -Wconversion -Wshadow -o CMakeFiles\\PixelGame.dir\\src\\core\\Text.cpp.obj -c D:\\PixelGame\\src\\core\\Text.cpp",
+  "file": "D:/PixelGame/src/core/Text.cpp",
+  "output": "D:/PixelGame/build/CMakeFiles/PixelGame.dir/src/core/Text.cpp.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\g++.exe -DGRAPHICS_API_OPENGL_33 -DPIXELGAME_ASSET_DIR=\\\"D:/PixelGame/assets\\\" -DPIXELGAME_DATA_DIR=\\\"D:/PixelGame/data\\\" -DPLATFORM_DESKTOP -ID:/PixelGame/src -ID:/PixelGame/build/_deps/raylib-src/src -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/nlohmann_json-src/include -g -std=c++17 -Wall -Wextra -Wpedantic -Wconversion -Wshadow -o CMakeFiles\\PixelGame.dir\\src\\entities\\Player.cpp.obj -c D:\\PixelGame\\src\\entities\\Player.cpp",
+  "file": "D:/PixelGame/src/entities/Player.cpp",
+  "output": "D:/PixelGame/build/CMakeFiles/PixelGame.dir/src/entities/Player.cpp.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\g++.exe -DGRAPHICS_API_OPENGL_33 -DPIXELGAME_ASSET_DIR=\\\"D:/PixelGame/assets\\\" -DPIXELGAME_DATA_DIR=\\\"D:/PixelGame/data\\\" -DPLATFORM_DESKTOP -ID:/PixelGame/src -ID:/PixelGame/build/_deps/raylib-src/src -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/nlohmann_json-src/include -g -std=c++17 -Wall -Wextra -Wpedantic -Wconversion -Wshadow -o CMakeFiles\\PixelGame.dir\\src\\world\\Map.cpp.obj -c D:\\PixelGame\\src\\world\\Map.cpp",
+  "file": "D:/PixelGame/src/world/Map.cpp",
+  "output": "D:/PixelGame/build/CMakeFiles/PixelGame.dir/src/world/Map.cpp.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\gcc.exe -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -D_CRT_SECURE_NO_WARNINGS -ID:/PixelGame/build/_deps/raylib-src/src -isystem D:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=gnu99 -o _deps\\raylib-build\\raylib\\CMakeFiles\\raylib.dir\\raudio.c.obj -c D:\\PixelGame\\build\\_deps\\raylib-src\\src\\raudio.c",
+  "file": "D:/PixelGame/build/_deps/raylib-src/src/raudio.c",
+  "output": "D:/PixelGame/build/_deps/raylib-build/raylib/CMakeFiles/raylib.dir/raudio.c.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\gcc.exe -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -D_CRT_SECURE_NO_WARNINGS -ID:/PixelGame/build/_deps/raylib-src/src -isystem D:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=gnu99 -o _deps\\raylib-build\\raylib\\CMakeFiles\\raylib.dir\\rcore.c.obj -c D:\\PixelGame\\build\\_deps\\raylib-src\\src\\rcore.c",
+  "file": "D:/PixelGame/build/_deps/raylib-src/src/rcore.c",
+  "output": "D:/PixelGame/build/_deps/raylib-build/raylib/CMakeFiles/raylib.dir/rcore.c.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\gcc.exe -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -D_CRT_SECURE_NO_WARNINGS -ID:/PixelGame/build/_deps/raylib-src/src -isystem D:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=gnu99 -o _deps\\raylib-build\\raylib\\CMakeFiles\\raylib.dir\\rmodels.c.obj -c D:\\PixelGame\\build\\_deps\\raylib-src\\src\\rmodels.c",
+  "file": "D:/PixelGame/build/_deps/raylib-src/src/rmodels.c",
+  "output": "D:/PixelGame/build/_deps/raylib-build/raylib/CMakeFiles/raylib.dir/rmodels.c.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\gcc.exe -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -D_CRT_SECURE_NO_WARNINGS -ID:/PixelGame/build/_deps/raylib-src/src -isystem D:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=gnu99 -o _deps\\raylib-build\\raylib\\CMakeFiles\\raylib.dir\\rshapes.c.obj -c D:\\PixelGame\\build\\_deps\\raylib-src\\src\\rshapes.c",
+  "file": "D:/PixelGame/build/_deps/raylib-src/src/rshapes.c",
+  "output": "D:/PixelGame/build/_deps/raylib-build/raylib/CMakeFiles/raylib.dir/rshapes.c.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\gcc.exe -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -D_CRT_SECURE_NO_WARNINGS -ID:/PixelGame/build/_deps/raylib-src/src -isystem D:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=gnu99 -o _deps\\raylib-build\\raylib\\CMakeFiles\\raylib.dir\\rtext.c.obj -c D:\\PixelGame\\build\\_deps\\raylib-src\\src\\rtext.c",
+  "file": "D:/PixelGame/build/_deps/raylib-src/src/rtext.c",
+  "output": "D:/PixelGame/build/_deps/raylib-build/raylib/CMakeFiles/raylib.dir/rtext.c.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\gcc.exe -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -D_CRT_SECURE_NO_WARNINGS -ID:/PixelGame/build/_deps/raylib-src/src -isystem D:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=gnu99 -o _deps\\raylib-build\\raylib\\CMakeFiles\\raylib.dir\\rtextures.c.obj -c D:\\PixelGame\\build\\_deps\\raylib-src\\src\\rtextures.c",
+  "file": "D:/PixelGame/build/_deps/raylib-src/src/rtextures.c",
+  "output": "D:/PixelGame/build/_deps/raylib-build/raylib/CMakeFiles/raylib.dir/rtextures.c.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\gcc.exe -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -D_CRT_SECURE_NO_WARNINGS -ID:/PixelGame/build/_deps/raylib-src/src -isystem D:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=gnu99 -o _deps\\raylib-build\\raylib\\CMakeFiles\\raylib.dir\\utils.c.obj -c D:\\PixelGame\\build\\_deps\\raylib-src\\src\\utils.c",
+  "file": "D:/PixelGame/build/_deps/raylib-src/src/utils.c",
+  "output": "D:/PixelGame/build/_deps/raylib-build/raylib/CMakeFiles/raylib.dir/utils.c.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\context.c.obj -c D:\\PixelGame\\build\\_deps\\raylib-src\\src\\external\\glfw\\src\\context.c",
+  "file": "D:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/context.c",
+  "output": "D:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/context.c.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\init.c.obj -c D:\\PixelGame\\build\\_deps\\raylib-src\\src\\external\\glfw\\src\\init.c",
+  "file": "D:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/init.c",
+  "output": "D:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/init.c.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\input.c.obj -c D:\\PixelGame\\build\\_deps\\raylib-src\\src\\external\\glfw\\src\\input.c",
+  "file": "D:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/input.c",
+  "output": "D:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/input.c.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\monitor.c.obj -c D:\\PixelGame\\build\\_deps\\raylib-src\\src\\external\\glfw\\src\\monitor.c",
+  "file": "D:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/monitor.c",
+  "output": "D:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/monitor.c.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\platform.c.obj -c D:\\PixelGame\\build\\_deps\\raylib-src\\src\\external\\glfw\\src\\platform.c",
+  "file": "D:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/platform.c",
+  "output": "D:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/platform.c.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\vulkan.c.obj -c D:\\PixelGame\\build\\_deps\\raylib-src\\src\\external\\glfw\\src\\vulkan.c",
+  "file": "D:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/vulkan.c",
+  "output": "D:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/vulkan.c.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\window.c.obj -c D:\\PixelGame\\build\\_deps\\raylib-src\\src\\external\\glfw\\src\\window.c",
+  "file": "D:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/window.c",
+  "output": "D:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/window.c.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\egl_context.c.obj -c D:\\PixelGame\\build\\_deps\\raylib-src\\src\\external\\glfw\\src\\egl_context.c",
+  "file": "D:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/egl_context.c",
+  "output": "D:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/egl_context.c.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\osmesa_context.c.obj -c D:\\PixelGame\\build\\_deps\\raylib-src\\src\\external\\glfw\\src\\osmesa_context.c",
+  "file": "D:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/osmesa_context.c",
+  "output": "D:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/osmesa_context.c.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\null_init.c.obj -c D:\\PixelGame\\build\\_deps\\raylib-src\\src\\external\\glfw\\src\\null_init.c",
+  "file": "D:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/null_init.c",
+  "output": "D:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/null_init.c.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\null_monitor.c.obj -c D:\\PixelGame\\build\\_deps\\raylib-src\\src\\external\\glfw\\src\\null_monitor.c",
+  "file": "D:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/null_monitor.c",
+  "output": "D:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/null_monitor.c.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\null_window.c.obj -c D:\\PixelGame\\build\\_deps\\raylib-src\\src\\external\\glfw\\src\\null_window.c",
+  "file": "D:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/null_window.c",
+  "output": "D:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/null_window.c.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\null_joystick.c.obj -c D:\\PixelGame\\build\\_deps\\raylib-src\\src\\external\\glfw\\src\\null_joystick.c",
+  "file": "D:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/null_joystick.c",
+  "output": "D:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/null_joystick.c.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\win32_module.c.obj -c D:\\PixelGame\\build\\_deps\\raylib-src\\src\\external\\glfw\\src\\win32_module.c",
+  "file": "D:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/win32_module.c",
+  "output": "D:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_module.c.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\win32_time.c.obj -c D:\\PixelGame\\build\\_deps\\raylib-src\\src\\external\\glfw\\src\\win32_time.c",
+  "file": "D:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/win32_time.c",
+  "output": "D:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_time.c.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\win32_thread.c.obj -c D:\\PixelGame\\build\\_deps\\raylib-src\\src\\external\\glfw\\src\\win32_thread.c",
+  "file": "D:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/win32_thread.c",
+  "output": "D:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_thread.c.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\win32_init.c.obj -c D:\\PixelGame\\build\\_deps\\raylib-src\\src\\external\\glfw\\src\\win32_init.c",
+  "file": "D:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/win32_init.c",
+  "output": "D:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_init.c.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\win32_joystick.c.obj -c D:\\PixelGame\\build\\_deps\\raylib-src\\src\\external\\glfw\\src\\win32_joystick.c",
+  "file": "D:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/win32_joystick.c",
+  "output": "D:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_joystick.c.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\win32_monitor.c.obj -c D:\\PixelGame\\build\\_deps\\raylib-src\\src\\external\\glfw\\src\\win32_monitor.c",
+  "file": "D:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/win32_monitor.c",
+  "output": "D:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_monitor.c.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\win32_window.c.obj -c D:\\PixelGame\\build\\_deps\\raylib-src\\src\\external\\glfw\\src\\win32_window.c",
+  "file": "D:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/win32_window.c",
+  "output": "D:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_window.c.obj"
+},
+{
+  "directory": "D:/PixelGame/build",
+  "command": "D:\\msys64\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/include -ID:/PixelGame/build/_deps/raylib-src/src/external/glfw/src -ID:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -Wall -o _deps\\raylib-build\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\wgl_context.c.obj -c D:\\PixelGame\\build\\_deps\\raylib-src\\src\\external\\glfw\\src\\wgl_context.c",
+  "file": "D:/PixelGame/build/_deps/raylib-src/src/external/glfw/src/wgl_context.c",
+  "output": "D:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/wgl_context.c.obj"
+}
+]
+
+# This file will be configured to contain variables for CPack. These variables
+# should be set in the CMake list file of the project before CPack module is
+# included. The list of available CPACK_xxx variables and their associated
+# documentation may be obtained using
+#  cpack --help-variable-list
+#
+# Some variables are common to all generators (e.g. CPACK_PACKAGE_NAME)
+# and some are specific to a generator
+# (e.g. CPACK_NSIS_EXTRA_INSTALL_COMMANDS). The generator specific variables
+# usually begin with CPACK_<GENNAME>_xxxx.
+
+
+set(CPACK_ARCHIVE_GID "-1")
+set(CPACK_ARCHIVE_UID "-1")
+set(CPACK_BUILD_SOURCE_DIRS "D:/PixelGame;D:/PixelGame/build")
+set(CPACK_CMAKE_GENERATOR "Ninja")
+set(CPACK_COMPONENT_UNSPECIFIED_HIDDEN "TRUE")
+set(CPACK_COMPONENT_UNSPECIFIED_REQUIRED "TRUE")
+set(CPACK_DEBIAN_PACKAGE_DEPENDS "libatomic1, libc6, libglfw3, libglu1-mesa | libglu1, libglx0, libopengl0")
+set(CPACK_DEBIAN_PACKAGE_NAME "libraylib-dev")
+set(CPACK_DEBIAN_PACKAGE_SHLIBDEPS "OFF")
+set(CPACK_DEFAULT_PACKAGE_DESCRIPTION_FILE "D:/CMake/share/cmake-4.4/Templates/CPack.GenericDescription.txt")
+set(CPACK_DEFAULT_PACKAGE_DESCRIPTION_SUMMARY "PixelGame built using CMake")
+set(CPACK_DMG_SLA_USE_RESOURCE_FILE_LICENSE "ON")
+set(CPACK_GENERATOR "ZIP;TGZ;DEB;RPM")
+set(CPACK_INNOSETUP_ARCHITECTURE "x64")
+set(CPACK_INSTALL_CMAKE_PROJECTS "D:/PixelGame/build;PixelGame;ALL;/")
+set(CPACK_INSTALL_PREFIX "C:/Program Files (x86)/PixelGame")
+set(CPACK_MODULE_PATH "D:/PixelGame/build/_deps/raylib-src/cmake")
+set(CPACK_NSIS_DISPLAY_NAME "raylib 5.5.0")
+set(CPACK_NSIS_INSTALLER_ICON_CODE "")
+set(CPACK_NSIS_INSTALLER_MUI_ICON_CODE "")
+set(CPACK_NSIS_INSTALL_ROOT "$PROGRAMFILES64")
+set(CPACK_NSIS_PACKAGE_NAME "raylib 5.5.0")
+set(CPACK_NSIS_UNINSTALL_NAME "Uninstall")
+set(CPACK_OBJCOPY_EXECUTABLE "D:/msys64/mingw64/bin/objcopy.exe")
+set(CPACK_OBJDUMP_EXECUTABLE "D:/msys64/mingw64/bin/objdump.exe")
+set(CPACK_OUTPUT_CONFIG_FILE "D:/PixelGame/build/CPackConfig.cmake")
+set(CPACK_PACKAGE_CONTACT "raysan5")
+set(CPACK_PACKAGE_DEFAULT_LOCATION "/")
+set(CPACK_PACKAGE_DESCRIPTION_FILE "D:/PixelGame/build/_deps/raylib-src/src/../README.md")
+set(CPACK_PACKAGE_DESCRIPTION_SUMMARY "Simple and easy-to-use library to enjoy videogames programming")
+set(CPACK_PACKAGE_FILE_NAME "raylib-5.5.0")
+set(CPACK_PACKAGE_INSTALL_DIRECTORY "raylib 5.5.0")
+set(CPACK_PACKAGE_INSTALL_REGISTRY_KEY "raylib 5.5.0")
+set(CPACK_PACKAGE_NAME "raylib")
+set(CPACK_PACKAGE_RELOCATABLE "true")
+set(CPACK_PACKAGE_VENDOR "Humanity")
+set(CPACK_PACKAGE_VERSION "5.5.0")
+set(CPACK_PACKAGE_VERSION_MAJOR "")
+set(CPACK_PACKAGE_VERSION_MINOR "")
+set(CPACK_PACKAGE_VERSION_PATCH "")
+set(CPACK_READELF_EXECUTABLE "D:/msys64/mingw64/bin/readelf.exe")
+set(CPACK_RESOURCE_FILE_LICENSE "D:/PixelGame/build/_deps/raylib-src/src/../LICENSE")
+set(CPACK_RESOURCE_FILE_README "D:/CMake/share/cmake-4.4/Templates/CPack.GenericDescription.txt")
+set(CPACK_RESOURCE_FILE_WELCOME "D:/PixelGame/build/_deps/raylib-src/src/../README.md")
+set(CPACK_RPM_PACKAGE_NAME "libraylib-devel")
+set(CPACK_SET_DESTDIR "OFF")
+set(CPACK_SOURCE_7Z "ON")
+set(CPACK_SOURCE_GENERATOR "7Z;ZIP")
+set(CPACK_SOURCE_OUTPUT_CONFIG_FILE "D:/PixelGame/build/CPackSourceConfig.cmake")
+set(CPACK_SOURCE_ZIP "ON")
+set(CPACK_SYSTEM_NAME "win64")
+set(CPACK_THREADS "1")
+set(CPACK_TOPLEVEL_TAG "win64")
+set(CPACK_WIX_SIZEOF_VOID_P "8")
+
+if(NOT CPACK_PROPERTIES_FILE)
+  set(CPACK_PROPERTIES_FILE "D:/PixelGame/build/CPackProperties.cmake")
+endif()
+
+if(EXISTS ${CPACK_PROPERTIES_FILE})
+  include(${CPACK_PROPERTIES_FILE})
+endif()
+
+# This file will be configured to contain variables for CPack. These variables
+# should be set in the CMake list file of the project before CPack module is
+# included. The list of available CPACK_xxx variables and their associated
+# documentation may be obtained using
+#  cpack --help-variable-list
+#
+# Some variables are common to all generators (e.g. CPACK_PACKAGE_NAME)
+# and some are specific to a generator
+# (e.g. CPACK_NSIS_EXTRA_INSTALL_COMMANDS). The generator specific variables
+# usually begin with CPACK_<GENNAME>_xxxx.
+
+
+set(CPACK_ARCHIVE_GID "-1")
+set(CPACK_ARCHIVE_UID "-1")
+set(CPACK_BUILD_SOURCE_DIRS "D:/PixelGame;D:/PixelGame/build")
+set(CPACK_CMAKE_GENERATOR "Ninja")
+set(CPACK_COMPONENT_UNSPECIFIED_HIDDEN "TRUE")
+set(CPACK_COMPONENT_UNSPECIFIED_REQUIRED "TRUE")
+set(CPACK_DEBIAN_PACKAGE_DEPENDS "libatomic1, libc6, libglfw3, libglu1-mesa | libglu1, libglx0, libopengl0")
+set(CPACK_DEBIAN_PACKAGE_NAME "libraylib-dev")
+set(CPACK_DEBIAN_PACKAGE_SHLIBDEPS "OFF")
+set(CPACK_DEFAULT_PACKAGE_DESCRIPTION_FILE "D:/CMake/share/cmake-4.4/Templates/CPack.GenericDescription.txt")
+set(CPACK_DEFAULT_PACKAGE_DESCRIPTION_SUMMARY "PixelGame built using CMake")
+set(CPACK_DMG_SLA_USE_RESOURCE_FILE_LICENSE "ON")
+set(CPACK_GENERATOR "7Z;ZIP")
+set(CPACK_IGNORE_FILES "/CVS/;/\\.svn/;/\\.bzr/;/\\.hg/;/\\.git/;\\.swp\$;\\.#;/#")
+set(CPACK_INNOSETUP_ARCHITECTURE "x64")
+set(CPACK_INSTALLED_DIRECTORIES "D:/PixelGame;/")
+set(CPACK_INSTALL_CMAKE_PROJECTS "")
+set(CPACK_INSTALL_PREFIX "C:/Program Files (x86)/PixelGame")
+set(CPACK_MODULE_PATH "D:/PixelGame/build/_deps/raylib-src/cmake")
+set(CPACK_NSIS_DISPLAY_NAME "raylib 5.5.0")
+set(CPACK_NSIS_INSTALLER_ICON_CODE "")
+set(CPACK_NSIS_INSTALLER_MUI_ICON_CODE "")
+set(CPACK_NSIS_INSTALL_ROOT "$PROGRAMFILES64")
+set(CPACK_NSIS_PACKAGE_NAME "raylib 5.5.0")
+set(CPACK_NSIS_UNINSTALL_NAME "Uninstall")
+set(CPACK_OBJCOPY_EXECUTABLE "D:/msys64/mingw64/bin/objcopy.exe")
+set(CPACK_OBJDUMP_EXECUTABLE "D:/msys64/mingw64/bin/objdump.exe")
+set(CPACK_OUTPUT_CONFIG_FILE "D:/PixelGame/build/CPackConfig.cmake")
+set(CPACK_PACKAGE_CONTACT "raysan5")
+set(CPACK_PACKAGE_DEFAULT_LOCATION "/")
+set(CPACK_PACKAGE_DESCRIPTION_FILE "D:/PixelGame/build/_deps/raylib-src/src/../README.md")
+set(CPACK_PACKAGE_DESCRIPTION_SUMMARY "Simple and easy-to-use library to enjoy videogames programming")
+set(CPACK_PACKAGE_FILE_NAME "raylib-5.5.0-Source")
+set(CPACK_PACKAGE_INSTALL_DIRECTORY "raylib 5.5.0")
+set(CPACK_PACKAGE_INSTALL_REGISTRY_KEY "raylib 5.5.0")
+set(CPACK_PACKAGE_NAME "raylib")
+set(CPACK_PACKAGE_RELOCATABLE "true")
+set(CPACK_PACKAGE_VENDOR "Humanity")
+set(CPACK_PACKAGE_VERSION "5.5.0")
+set(CPACK_PACKAGE_VERSION_MAJOR "")
+set(CPACK_PACKAGE_VERSION_MINOR "")
+set(CPACK_PACKAGE_VERSION_PATCH "")
+set(CPACK_READELF_EXECUTABLE "D:/msys64/mingw64/bin/readelf.exe")
+set(CPACK_RESOURCE_FILE_LICENSE "D:/PixelGame/build/_deps/raylib-src/src/../LICENSE")
+set(CPACK_RESOURCE_FILE_README "D:/CMake/share/cmake-4.4/Templates/CPack.GenericDescription.txt")
+set(CPACK_RESOURCE_FILE_WELCOME "D:/PixelGame/build/_deps/raylib-src/src/../README.md")
+set(CPACK_RPM_PACKAGE_NAME "libraylib-devel")
+set(CPACK_RPM_PACKAGE_SOURCES "ON")
+set(CPACK_SET_DESTDIR "OFF")
+set(CPACK_SOURCE_7Z "ON")
+set(CPACK_SOURCE_GENERATOR "7Z;ZIP")
+set(CPACK_SOURCE_IGNORE_FILES "/CVS/;/\\.svn/;/\\.bzr/;/\\.hg/;/\\.git/;\\.swp\$;\\.#;/#")
+set(CPACK_SOURCE_INSTALLED_DIRECTORIES "D:/PixelGame;/")
+set(CPACK_SOURCE_OUTPUT_CONFIG_FILE "D:/PixelGame/build/CPackSourceConfig.cmake")
+set(CPACK_SOURCE_PACKAGE_FILE_NAME "raylib-5.5.0-Source")
+set(CPACK_SOURCE_TOPLEVEL_TAG "win64-Source")
+set(CPACK_SOURCE_ZIP "ON")
+set(CPACK_STRIP_FILES "")
+set(CPACK_SYSTEM_NAME "win64")
+set(CPACK_THREADS "1")
+set(CPACK_TOPLEVEL_TAG "win64-Source")
+set(CPACK_WIX_SIZEOF_VOID_P "8")
+
+if(NOT CPACK_PROPERTIES_FILE)
+  set(CPACK_PROPERTIES_FILE "D:/PixelGame/build/CPackProperties.cmake")
+endif()
+
+if(EXISTS ${CPACK_PROPERTIES_FILE})
+  include(${CPACK_PROPERTIES_FILE})
+endif()
