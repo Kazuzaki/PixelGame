@@ -1,0 +1,12 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/PixelGame/build/cmake_install.cmake",
+		"D:/PixelGame/build/_deps/nlohmann_json-build/cmake_install.cmake",
+		"D:/PixelGame/build/_deps/raylib-build/cmake_install.cmake",
+		"D:/PixelGame/build/_deps/raylib-build/raylib/cmake_install.cmake",
+		"D:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/cmake_install.cmake",
+		"D:/PixelGame/build/_deps/raylib-build/raylib/external/glfw/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
