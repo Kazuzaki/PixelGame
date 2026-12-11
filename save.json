@@ -1,0 +1,219 @@
+{
+  "bossProgress": {
+    "fortress": false,
+    "kingdom": false,
+    "ruins": false
+  },
+  "bossesDefeated": 0,
+  "class": "knight",
+  "currentMap": "town",
+  "eliteProgress": {
+    "fortress": false,
+    "kingdom": false,
+    "ruins": false
+  },
+  "equipment": [
+    {
+      "name": "Runed Ring",
+      "price": 240,
+      "rarity": "Epic",
+      "slot": "Ring",
+      "source": "enemy",
+      "stats": {
+        "criticalChancePercent": 3.799999952316284,
+        "defense": 8.100000381469727,
+        "stamina": 15.5
+      },
+      "type": "Equipment"
+    },
+    {
+      "name": "Runed Weapon",
+      "price": 240,
+      "rarity": "Epic",
+      "slot": "Weapon",
+      "source": "enemy",
+      "stats": {
+        "criticalChancePercent": 4.800000190734863,
+        "health": 33.099998474121094,
+        "moveSpeed": 6.300000190734863
+      },
+      "type": "Equipment"
+    },
+    {
+      "name": "Wayfarer's Armor",
+      "price": 120,
+      "rarity": "Rare",
+      "slot": "Armor",
+      "source": "chest",
+      "stats": {
+        "fireDamage": 5.400000095367432,
+        "health": 20.5
+      },
+      "type": "Equipment"
+    },
+    {
+      "name": "Wayfarer's Gloves",
+      "price": 120,
+      "rarity": "Rare",
+      "slot": "Gloves",
+      "source": "chest",
+      "stats": {
+        "fireDamage": 7.400000095367432,
+        "health": 11.399999618530273
+      },
+      "type": "Equipment"
+    },
+    {
+      "name": "Wayfarer's Boots",
+      "price": 120,
+      "rarity": "Rare",
+      "slot": "Boots",
+      "source": "enemy",
+      "stats": {
+        "attack": 2.4000000953674316,
+        "fireDamage": 4.199999809265137
+      },
+      "type": "Equipment"
+    }
+  ],
+  "experience": 32,
+  "experienceToNextLevel": 204,
+  "formatVersion": 4,
+  "gold": 82,
+  "health": 211,
+  "inventory": [
+    {
+      "amount": 1,
+      "name": "Crafting Material",
+      "rarity": "Rare",
+      "type": "Material"
+    },
+    {
+      "amount": 1,
+      "name": "Crafting Material",
+      "rarity": "Rare",
+      "type": "Material"
+    },
+    {
+      "amount": 1,
+      "name": "Crafting Material",
+      "rarity": "Rare",
+      "type": "Material"
+    },
+    {
+      "name": "Rare Reforged Weapon",
+      "price": 120,
+      "rarity": "Rare",
+      "slot": "Weapon",
+      "source": "reforge-rare",
+      "stats": {
+        "attack": 2.799999952316284,
+        "attackSpeed": 4.5
+      },
+      "type": "Equipment"
+    },
+    {
+      "name": "Wayfarer's Weapon",
+      "price": 120,
+      "rarity": "Rare",
+      "slot": "Weapon",
+      "source": "chest",
+      "stats": {
+        "attack": 4.900000095367432,
+        "stamina": 17.200000762939453
+      },
+      "type": "Equipment"
+    },
+    {
+      "amount": 1,
+      "name": "Crafting Material",
+      "rarity": "Rare",
+      "type": "Material"
+    },
+    {
+      "name": "Wayfarer's Gloves",
+      "price": 120,
+      "rarity": "Rare",
+      "slot": "Gloves",
+      "source": "enemy",
+      "stats": {
+        "health": 11.699999809265137,
+        "moveSpeed": 4.699999809265137
+      },
+      "type": "Equipment"
+    }
+  ],
+  "learnedSkills": {
+    "knight": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "lancer": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "tanker": [
+      true,
+      false,
+      false,
+      false
+    ]
+  },
+  "level": 4,
+  "materials": 3,
+  "openedChests": {
+    "fortress": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "kingdom": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "ruins": [
+      true,
+      true,
+      true,
+      false,
+      false
+    ]
+  },
+  "permanentAttackBonus": 8,
+  "position": {
+    "x": 964.860107421875,
+    "y": 555.5545043945313
+  },
+  "questKills": 26,
+  "quickPotionSlots": [
+    "",
+    "",
+    "",
+    ""
+  ],
+  "skillPoints": 3,
+  "stamina": 115.5,
+  "statProgress": {
+    "attack": 15,
+    "availablePoints": 0,
+    "defense": 0,
+    "health": 0,
+    "stamina": 0
+  },
+  "storage": [],
+  "unlockedMaps": {
+    "fortress": false,
+    "kingdom": false,
+    "ruins": true
+  },
+  "upgradeLevel": 2
+}
